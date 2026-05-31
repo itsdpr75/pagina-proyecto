@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCapture - Verificación de Seguridad</title>
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --secondary: #8b5cf6;
+            --background: #0f172a;
+            --surface: #1e293b;
+            --text: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --success: #10b981;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+            margin: 0;
+            padding: 0;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--background);
+        }
+        
+        .email-header {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.9) 100%);
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .email-content {
+            padding: 40px 30px;
+            background: var(--surface);
+            margin: 20px;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid rgba(51, 65, 85, 0.5);
+        }
+        
+        .security-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        
+        .verification-code {
+            background: rgba(15, 23, 42, 0.7);
+            border: 2px dashed var(--primary);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px auto;
+            max-width: 400px;
+        }
+        
+        .code {
+            font-family: monospace;
+            font-size: 2.5rem;
+            letter-spacing: 10px;
+            color: var(--success);
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        
+        .expiry {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 14px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 20px 0;
+            font-size: 1.1rem;
+        }
+        
+        .info-box {
+            background: rgba(14, 165, 233, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: left;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .info-box h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+        
+        .device-info {
+            background: rgba(30, 41, 59, 0.7);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .warning {
+            color: #f59e0b;
+            font-weight: 600;
+            margin: 20px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .email-content {
+                margin: 10px;
+                padding: 25px 20px;
+            }
+            
+            .code {
+                font-size: 2rem;
+                letter-spacing: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <div class="logo">
+                <div class="logo-text">Omni<span>Capture</span></div>
+            </div>
+            <h1>🔐 Verificación de Seguridad</h1>
+        </div>
+        
+        <div class="email-content">
+            <div class="security-icon">🔒</div>
+            <h2>Se ha detectado un intento de inicio de sesión</h2>
+            <p>Hola <strong>Alejandro Márquez</strong>,</p>
+            <p>Se ha intentado acceder a tu cuenta de OmniCapture desde un nuevo dispositivo. Por favor, verifica que eres tú.</p>
+            
+            <div class="device-info">
+                <p><strong>📱 Dispositivo:</strong> Chrome en Windows 10</p>
+                <p><strong>📍 Ubicación:</strong> Madrid, España</p>
+                <p><strong>🕐 Fecha y hora:</strong> 15 de noviembre de 2024, 14:30 GMT+1</p>
+                <p><strong>🌐 Dirección IP:</strong> 192.168.1.105</p>
+            </div>
+            
+            <p>Si reconoces este intento de inicio de sesión, utiliza el siguiente código de verificación:</p>
+            
+            <div class="verification-code">
+                <p>Tu código de verificación es:</p>
+                <div class="code">4 7 2 9 1 8</div>
+                <p class="expiry">Válido por 10 minutos</p>
+            </div>
+            
+            <p class="warning">⚠️ No compartas este código con nadie. OmniCapture nunca te pedirá tu contraseña o código de verificación por correo.</p>
+            
+            <a href="https://auth.omnicapture.es/verify" class="btn">Verificar Ahora</a>
+            
+            <div class="info-box">
+                <h3>¿No has intentado iniciar sesión?</h3>
+                <p>Si no reconoces este intento de acceso:</p>
+                <ol>
+                    <li>No uses el código de verificación</li>
+                    <li>Cambia tu contraseña inmediatamente</li>
+                    <li>Contacta con nuestro equipo de soporte</li>
+                </ol>
+                <p><a href="https://support.omnicapture.es" style="color: var(--primary);">Reportar actividad sospechosa</a></p>
+            </div>
+            
+            <p>¿Problemas con el botón? Copia y pega este enlace en tu navegador:<br>
+            <small style="color: var(--text-secondary);">https://auth.omnicapture.es/verify?token=xyz789</small></p>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 OmniCapture. Todos los derechos reservados.</p>
+            <p>Este correo fue enviado automáticamente por motivos de seguridad.</p>
+            <p>Si tienes alguna pregunta, contacta con <a href="mailto:soporte@omnicapture.es" style="color: var(--primary);">soporte@omnicapture.es</a></p>
+        </div>
+    </div>
+</body>
+</html>

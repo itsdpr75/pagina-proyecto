@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "title": "Modelado 3D de personaje",
+    "shortDescription": "Diseño de personaje para videojuego de aventuras",
+    "description": "Este es un modelo 3D de personaje principal creado para un videojuego de aventuras. Incluye rigging completo y animaciones básicas.",
+    "image": "images/proyecto1.jpg",
+    "category": "3D",
+    "tags": ["Personaje", "Videojuegos", "Blender"],
+    "date": "2025-03-01",
+    "lock": true,
+    "color": "#4287f5",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto1.jpg' alt='Modelado 3D' style='width:100%; max-height:400px; object-fit:cover;'><h3>Modelado 3D de personaje</h3><p>Este proyecto fue desarrollado utilizando Blender 3.5 para crear un personaje principal de un videojuego de aventuras. El proceso incluyó:</p><ul><li>Concepto inicial y bocetos</li><li>Modelado de baja resolución</li><li>Esculpido de detalles</li><li>Retopología para optimización</li><li>UV unwrapping</li><li>Texturizado en Substance Painter</li><li>Rigging y animaciones básicas</li></ul><div class='galeria'><img src='images/proyecto1_wireframe.jpg' alt='Wireframe'><img src='images/proyecto1.jpg' alt='Textura'></div><p>El personaje fue optimizado para motores de juego modernos, manteniendo un balance entre calidad visual y rendimiento.</p><div class='video-container'><iframe width='560' height='315' src='https://www.youtube.com/embed/12345' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture' allowfullscreen></iframe></div><h4>Especificaciones técnicas:</h4><ul><li>Polígonos: 15,000</li><li>Textura: 2K PBR</li><li>Animaciones: 24</li><li>Software: Blender, Substance Painter, Unity</li></ul></div>"
+},
+  {
+    "id": 2,
+    "title": "Shader de agua realista",
+    "shortDescription": "Shader personalizado para simulación de agua en tiempo real",
+    "description": "Implementación de shaders avanzados para simular agua realista en tiempo real, con reflejos, refracciones y movimiento de ondas.",
+    "image": "images/proyecto2.jpg",
+    "category": "Shaders",
+    "tags": ["GLSL", "Unity", "Efectos"],
+    "date": "2025-02-15",
+    "color": "#42f5c5",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto2.jpg' alt='Shader de agua' style='width:100%; max-height:400px; object-fit:cover;'><h3>Shader de agua realista</h3><p>Este shader fue desarrollado utilizando HLSL/GLSL para crear una simulación de agua realista en tiempo real. Características principales:</p><ul><li>Simulación de ondas basada en ecuaciones de onda</li><li>Reflejos dinámicos basados en cubemaps y planar reflections</li><li>Refracción con distorsión dinámica</li><li>Espuma en orillas y colisiones</li><li>Caustics proyectados en superficies sumergidas</li></ul><h4>Código destacado:</h4><pre><code class='language-glsl'>// Fragmento de código para cálculo de ondas\nvoid vert (inout appdata_full v) {\n    float3 worldPos = mul(unity_ObjectToWorld, v.vertex).xyz;\n    float phase = _Time.y * _WaveSpeed;\n    float amplitude = _WaveHeight * 0.5;\n    \n    // Calcular ondas usando senos\n    worldPos.y += amplitude * sin(worldPos.x * _WaveFrequency + phase);\n    worldPos.y += amplitude * 0.5 * sin(worldPos.z * _WaveFrequency * 2.0 + phase * 1.2);\n    \n    v.vertex.xyz = mul(unity_WorldToObject, float4(worldPos, 1)).xyz;\n}\n</code></pre><div class='galeria'><img src='images/proyecto2_wireframe.jpg' alt='Wireframe'><img src='images/proyecto2_normal.jpg' alt='Normal Maps'></div><p>El shader ha sido optimizado para funcionar tanto en PC como en dispositivos móviles, con variantes de calidad para diferentes plataformas.</p></div>"
+  },
+  {
+    "id": 3,
+    "title": "Generador procedural de terreno",
+    "shortDescription": "Sistema para crear terrenos infinitos procedurales",
+    "description": "Sistema de generación procedural de terrenos utilizando algoritmos de ruido para crear mundos infinitos y detallados.",
+    "image": "images/proyecto3.jpg",
+    "category": "Programación",
+    "tags": ["Procedural", "C#", "Unity"],
+    "date": "2025-01-20",
+    "color": "#f54263",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto3.jpg' alt='Terreno procedural' style='width:100%; max-height:400px; object-fit:cover;'><h3>Generador procedural de terreno</h3><p>Sistema desarrollado en C# y Unity para generar terrenos infinitos utilizando algoritmos de ruido procedural. El sistema puede:</p><ul><li>Generar terreno de forma dinámica e infinita</li><li>Usar diferentes tipos de ruido (Perlin, Simplex, Voronoi)</li><li>Colocar automáticamente vegetación, rocas y otros objetos</li><li>Sistemas de biomas basados en temperatura y humedad</li><li>LOD (Level of Detail) dinámico para optimizar rendimiento</li></ul><h4>Código de ejemplo:</h4><pre><code class='language-csharp'>// Generación de altura utilizando octavas de ruido\nprivate float GenerateHeightAtPoint(float x, float z) {\n    float height = 0;\n    float amplitude = 1;\n    float frequency = 1;\n    \n    for (int i = 0; i < octaves; i++) {\n        float sampleX = x * frequency;\n        float sampleZ = z * frequency;\n        \n        float perlinValue = Mathf.PerlinNoise(sampleX, sampleZ) * 2f - 1f;\n        height += perlinValue * amplitude;\n        \n        amplitude *= persistence;\n        frequency *= lacunarity;\n    }\n    \n    return height;\n}\n</code></pre><div class='video-container'><video width='560' height='315' controls><source src='videos/terrain_demo.mp4' type='video/mp4'>Tu navegador no soporta video HTML5.</video></div><h4>Métricas de rendimiento:</h4><ul><li>Chunks generados: hasta 512 (16x16 km)</li><li>FPS: 120+ en hardware moderno</li><li>Memoria: ~500MB para terreno completo</li></ul></div>"
+  },
+  {
+    "id": 4,
+    "title": "Sistema de partículas de fuego",
+    "shortDescription": "Sistema avanzado para simulación de llamas y fuego",
+    "description": "Sistema de partículas para simular fuego realista con interacciones físicas, iluminación dinámica y generación procedural.",
+    "image": "images/proyecto4.jpg",
+    "category": "VFX",
+    "tags": ["Partículas", "Simulación", "Unity"],
+    "date": "2024-12-05",
+    "color": "#f5a742",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto4.jpg' alt='Sistema de partículas' style='width:100%; max-height:400px; object-fit:cover;'><h3>Sistema de partículas de fuego</h3><p>Un sistema avanzado de partículas para simular fuego realista con diferentes comportamientos y variaciones.</p><div class='galeria'><img src='images/proyecto4_1.jpg' alt='Fuego 1'><img src='images/proyecto4_2.jpg' alt='Fuego 2'><img src='images/proyecto4_3.jpg' alt='Fuego 3'></div><h4>Características principales:</h4><ul><li>Simulación de convección de calor</li><li>Interacción con el viento y obstáculos</li><li>Iluminación dinámica para escenas nocturnas</li><li>GPU instancing para alto rendimiento</li><li>Emisión de humo integrada</li></ul><p>Este sistema se puede personalizar fácilmente para diferentes tipos de fuego: hogueras, antorchas, incendios forestales, explosiones, etc.</p></div>"
+  },
+  {
+    "id": 5,
+    "title": "Juego de rompecabezas AR",
+    "shortDescription": "Juego de realidad aumentada para dispositivos móviles",
+    "description": "Videojuego de rompecabezas que utiliza realidad aumentada para crear experiencias interactivas en el mundo real.",
+    "image": "images/proyecto5.jpg",
+    "category": "AR/VR",
+    "tags": ["AR", "Unity", "C#"],
+    "date": "2024-11-12",
+    "color": "#9942f5",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto5.jpg' alt='Juego AR' style='width:100%; max-height:400px; object-fit:cover;'><h3>Juego de rompecabezas AR</h3><p>Este proyecto es un videojuego de rompecabezas que utiliza realidad aumentada para crear experiencias interactivas en espacios físicos reales.</p><h4>Tecnologías utilizadas:</h4><ul><li>Unity AR Foundation</li><li>ARKit/ARCore</li><li>SLAM (Simultaneous Localization and Mapping)</li><li>Reconocimiento de imágenes</li><li>Detección de planos</li></ul><div class='video-container'><iframe width='560' height='315' src='https://www.youtube.com/embed/67890' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture' allowfullscreen></iframe></div><h4>Mecánicas principales:</h4><p>El juego permite a los usuarios colocar objetos virtuales en su entorno real y resolver puzles interactuando con ellos físicamente. Los objetos responden a las condiciones del mundo real, como la iluminación y las superficies.</p><p>El sistema de detección de planos permite que el juego reconozca mesas, suelos y otras superficies planas para colocar el tablero de juego.</p></div>"
+  },
+  {
+    "id": 6,
+    "title": "Visualizador de datos 3D",
+    "shortDescription": "Herramienta para visualizar conjuntos de datos complejos en 3D",
+    "description": "Herramienta interactiva que permite visualizar grandes conjuntos de datos en entornos tridimensionales para facilitar análisis y comprensión.",
+    "image": "images/proyecto6.jpg",
+    "category": "Visualización",
+    "tags": ["Datos", "ThreeJS", "WebGL"],
+    "date": "2024-10-25",
+    "color": "#42b0f5",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto6.jpg' alt='Visualizador 3D' style='width:100%; max-height:400px; object-fit:cover;'><h3>Visualizador de datos 3D</h3><p>Esta herramienta web permite visualizar grandes conjuntos de datos complejos en entornos tridimensionales, facilitando el análisis y la comprensión de información multidimensional.</p><h4>Características:</h4><ul><li>Soporta conjuntos de datos con hasta 10 dimensiones</li><li>Múltiples técnicas de visualización (dispersión 3D, superficies, volúmenes)</li><li>Clustering automático con algoritmos de ML</li><li>Interactividad completa (zoom, rotación, selección)</li><li>Exportación a formatos estándar (OBJ, GLTF)</li></ul><div class='code-example'><pre><code class='language-javascript'>// Ejemplo de creación de visualización 3D con ThreeJS\nfunction createDataPoints(dataset) {\n    const geometry = new THREE.BufferGeometry();\n    const positions = [];\n    const colors = [];\n    const sizes = [];\n    \n    dataset.forEach(point => {\n        // Posición en espacio 3D\n        positions.push(point.x, point.y, point.z);\n        \n        // Color basado en agrupamiento\n        const color = getClusterColor(point.cluster);\n        colors.push(color.r, color.g, color.b);\n        \n        // Tamaño basado en importancia\n        sizes.push(point.importance * 10);\n    });\n    \n    geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));\n    geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));\n    geometry.setAttribute('size', new THREE.Float32BufferAttribute(sizes, 1));\n    \n    const material = new THREE.PointsMaterial({\n        size: 0.1,\n        vertexColors: true,\n        sizeAttenuation: true\n    });\n    \n    return new THREE.Points(geometry, material);\n}\n</code></pre></div><p>La herramienta ha sido utilizada en proyectos de investigación científica y análisis de datos empresariales para descubrir patrones ocultos en conjuntos de datos complejos.</p></div>"
+  },
+  {
+    "id": 7,
+    "title": "Asset de vegetación procedural",
+    "shortDescription": "Sistema para generar árboles y plantas procedurales",
+    "description": "Asset para Unity que permite generar vegetación procedural con alta variedad y bajo impacto en rendimiento.",
+    "image": "images/proyecto7.jpg",
+    "category": "Assets",
+    "tags": ["Procedural", "Unity", "Vegetación"],
+    "date": "2024-09-10",
+    "color": "#42f575",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto7.jpg' alt='Vegetación procedural' style='width:100%; max-height:400px; object-fit:cover;'><h3>Asset de vegetación procedural</h3><p>Este asset para Unity permite generar árboles, arbustos y otras plantas de forma procedural, ofreciendo infinitas variaciones con un rendimiento optimizado.</p><div class='galeria'><img src='images/proyecto7_1.jpg' alt='Árbol 1'><img src='images/proyecto7_2.jpg' alt='Árbol 2'><img src='images/proyecto7_3.jpg' alt='Árbol 3'></div><h4>Características principales:</h4><ul><li>Generación basada en L-Systems</li><li>Variación controlada por semilla</li><li>LOD automático</li><li>Sistema de viento integrado</li><li>Sombreado optimizado con instancing</li><li>Compatible con URP, HDRP y Built-in Render Pipeline</li></ul><p>Incluye editores personalizados para facilitar la creación y ajuste de diferentes especies de plantas, con controles para altura, densidad, forma y otros parámetros.</p></div>"
+  },
+  {
+    "id": 8,
+    "title": "IA para comportamiento de NPCs",
+    "shortDescription": "Sistema de inteligencia artificial para personajes no jugables",
+    "description": "Sistema avanzado de IA para crear comportamientos realistas y adaptativos en personajes no jugables de videojuegos.",
+    "image": "images/proyecto8.jpg",
+    "category": "Programación",
+    "tags": ["IA", "Comportamiento", "C#"],
+    "date": "2024-08-05",
+    "color": "#f542c8",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto8.jpg' alt='IA para NPCs' style='width:100%; max-height:400px; object-fit:cover;'><h3>IA para comportamiento de NPCs</h3><p>Este sistema implementa inteligencia artificial avanzada para crear personajes no jugables (NPCs) con comportamientos realistas, adaptables y que aprenden del entorno y las acciones del jugador.</p><h4>Arquitectura del sistema:</h4><ul><li>Árboles de comportamiento</li><li>Máquinas de estados jerárquicas</li><li>Sistema de percepción sensorial</li><li>Memoria a corto y largo plazo</li><li>Toma de decisiones basada en utilidad</li><li>Planificación GOAP (Goal-Oriented Action Planning)</li></ul><div class='code-example'><pre><code class='language-csharp'>// Ejemplo de sistema de percepción para NPC\npublic class NPCPerception : MonoBehaviour {\n    public float visionRange = 15f;\n    public float visionAngle = 120f;\n    public float hearingRange = 20f;\n    \n    private List<GameObject> detectedEntities = new List<GameObject>();\n    \n    void Update() {\n        // Actualizar percepción visual\n        DetectVisualEntities();\n        \n        // Actualizar percepción auditiva\n        DetectAudibleEntities();\n        \n        // Evaluar amenazas y oportunidades\n        EvaluateDetectedEntities();\n    }\n    \n    private void DetectVisualEntities() {\n        Collider[] colliders = Physics.OverlapSphere(transform.position, visionRange, entityLayers);\n        \n        foreach (var collider in colliders) {\n            Vector3 directionToTarget = collider.transform.position - transform.position;\n            float angle = Vector3.Angle(transform.forward, directionToTarget);\n            \n            if (angle <= visionAngle * 0.5f) {\n                // Comprobar si hay obstáculos que bloquean la visión\n                if (!Physics.Raycast(transform.position, directionToTarget, directionToTarget.magnitude, obstacleLayers)) {\n                    // Entidad visible\n                    AddToMemory(collider.gameObject, PerceptionType.Visual);\n                }\n            }\n        }\n    }\n}\n</code></pre></div><p>Este sistema se ha implementado en varios proyectos para crear NPCs con comportamientos orgánicos y creíbles que reaccionan de forma natural a los eventos del mundo del juego.</p></div>"
+  },
+  {
+    "id": 9,
+    "title": "Plugin de efectos de post-procesado",
+    "shortDescription": "Efectos visuales avanzados para cámaras de juego",
+    "description": "Conjunto de efectos de post-procesado para mejorar la calidad visual de videojuegos, incluyendo SSAO, bloom, DOF y más.",
+    "image": "images/proyecto9.jpg",
+    "category": "VFX",
+    "tags": ["Post-proceso", "Shaders", "Unity"],
+    "date": "2024-07-12",
+    "color": "#a8a8a8",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto9.jpg' alt='Post-procesado' style='width:100%; max-height:400px; object-fit:cover;'><h3>Plugin de efectos de post-procesado</h3><p>Este plugin proporciona efectos visuales avanzados de post-procesado para mejorar la calidad visual de videojuegos y aplicaciones 3D.</p><div class='imagen-comparativa'><div class='antes'><img src='images/proyecto9_antes.jpg' alt='Antes del post-proceso'><span>Antes</span></div><div class='despues'><img src='images/proyecto9_despues.jpg' alt='Después del post-proceso'><span>Después</span></div></div><h4>Efectos incluidos:</h4><ul><li>SSAO (Screen Space Ambient Occlusion)</li><li>Bloom adaptativo con threshold y scatter</li><li>DOF (Depth of Field) con bokeh</li><li>Corrección de color con LUTs</li><li>Motion blur de alta calidad</li><li>Antialiasing FXAA y SMAA</li><li>Lens flares y godrays</li></ul><p>Todos los efectos están optimizados para funcionar en tiempo real en hardware moderno, con opciones para ajustar la calidad según las necesidades del proyecto.</p><h4>Compatibilidad:</h4><p>Compatible con Unity 2021 y superior, funciona con URP y HDRP.</p></div>"
+  },
+  {
+    "id": 10,
+    "title": "Herramienta de diseño de niveles",
+    "shortDescription": "Editor visual para crear y iterar niveles de juego",
+    "description": "Herramienta para diseñadores de niveles que permite crear, probar y refinar escenarios de juego de forma visual e intuitiva.",
+    "image": "images/proyecto10.jpg",
+    "category": "Editor",
+    "tags": ["Herramientas", "Diseño", "Unity"],
+    "date": "2024-06-20",
+    "color": "#f5e042",
+    "popupHTML": "<div class='proyecto-detalle'><img src='images/proyecto10.jpg' alt='Editor de niveles' style='width:100%; max-height:400px; object-fit:cover;'><h3>Herramienta de diseño de niveles</h3><p>Esta herramienta de editor extendido para Unity facilita el proceso de diseño, creación y prueba de niveles de juego, permitiendo a los diseñadores trabajar de forma más eficiente y creativa.</p><h4>Funcionalidades principales:</h4><ul><li>Pintura de terreno y objetos con inteligencia contextual</li><li>Herramientas de distribución procedural controlada</li><li>Sistema visual de scripting para comportamientos</li><li>Pruebas de jugabilidad integradas</li><li>Análisis de flujo y dificultad</li><li>Generación automática de navmesh</li><li>Gestión avanzada de prefabs</li></ul><div class='video-container'><video width='560' height='315' controls><source src='videos/level_editor_demo.mp4' type='video/mp4'>Tu navegador no soporta video HTML5.</video></div><p>Esta herramienta ha reducido significativamente el tiempo necesario para crear y refinar niveles, permitiendo iteraciones más rápidas y mejor calidad final.</p></div>"
+  }
+]

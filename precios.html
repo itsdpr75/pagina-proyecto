@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precios - OmniCapture</title>
+    <meta name="description" content="Precios de servicios de fotogrametría, escaneo 3D y acceso a la plataforma de assets de OmniCapture.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles-base.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="index.html#como-funciona">Cómo Funciona</a></li>
+                    <li><a href="galery/galery.html">Galería</a></li>
+                    <li><a href="precios.html" class="active">Precios</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                    <li><a href="recursos.html" class="floating">Assets & API</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero de Precios -->
+    <section class="hero-subpage">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nuestros Precios</h1>
+                <p>Soluciones flexibles adaptadas a cada tipo de proyecto y cliente</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios de Escaneo -->
+    <section class="precios-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-camera"></i> Servicios de Escaneo</h2>
+                <p>Encarga el escaneo de tus objetos y recibe assets 3D listos para usar</p>
+            </div>
+
+            <div class="precios-escaneo-grid">
+                <!-- Objeto Pequeño -->
+                <div class="precio-escaneo-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                        <h3>Objeto Pequeño</h3>
+                        <p class="precio-desc">Para objetos que caben en una mano</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">149</span>
+                            <span class="period">/objeto</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Hasta 15cm de tamaño</li>
+                            <li><i class="fas fa-check"></i> Escaneo en estudio controlado</li>
+                            <li><i class="fas fa-check"></i> Texturas PBR 4K</li>
+                            <li><i class="fas fa-check"></i> 8 mapas de textura</li>
+                            <li><i class="fas fa-check"></i> Formatos: FBX, OBJ, glTF</li>
+                            <li><i class="fas fa-check"></i> Entrega en 5-7 días</li>
+                        </ul>
+                        <a href="index.html#contacto" class="btn btn-full">Solicitar Presupuesto</a>
+                    </div>
+                </div>
+
+                <!-- Objeto Mediano -->
+                <div class="precio-escaneo-card featured">
+                    <div class="precio-badge">Más popular</div>
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                        <h3>Objeto Mediano</h3>
+                        <p class="precio-desc">Para objetos de tamaño medio</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">299</span>
+                            <span class="period">/objeto</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Hasta 60cm de tamaño</li>
+                            <li><i class="fas fa-check"></i> Escaneo en estudio controlado</li>
+                            <li><i class="fas fa-check"></i> Texturas PBR 8K</li>
+                            <li><i class="fas fa-check"></i> 8 mapas de textura</li>
+                            <li><i class="fas fa-check"></i> Formatos: FBX, OBJ, glTF</li>
+                            <li><i class="fas fa-check"></i> Entrega en 7-10 días</li>
+                        </ul>
+                        <a href="index.html#contacto" class="btn btn-full">Solicitar Presupuesto</a>
+                    </div>
+                </div>
+
+                <!-- Objeto Grande -->
+                <div class="precio-escaneo-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-chair"></i>
+                        </div>
+                        <h3>Objeto Grande</h3>
+                        <p class="precio-desc">Para objetos voluminosos</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">549</span>
+                            <span class="period">/objeto</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Hasta 2m de tamaño</li>
+                            <li><i class="fas fa-check"></i> Escaneo en estudio o exteriores</li>
+                            <li><i class="fas fa-check"></i> Texturas PBR 8K</li>
+                            <li><i class="fas fa-check"></i> 8 mapas de textura</li>
+                            <li><i class="fas fa-check"></i> Formatos: FBX, OBJ, glTF</li>
+                            <li><i class="fas fa-check"></i> Entrega en 10-14 días</li>
+                        </ul>
+                        <a href="index.html#contacto" class="btn btn-full">Solicitar Presupuesto</a>
+                    </div>
+                </div>
+
+                <!-- Estructura/Edificio -->
+                <div class="precio-escaneo-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Estructura / Edificio</h3>
+                        <p class="precio-desc">Para grandes estructuras</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">Personalizado</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Cualquier tamaño</li>
+                            <li><i class="fas fa-check"></i> Escaneo en exteriores con drone</li>
+                            <li><i class="fas fa-check"></i> Texturas PBR hasta 16K</li>
+                            <li><i class="fas fa-check"></i> Mallas optimizadas</li>
+                            <li><i class="fas fa-check"></i> Documentación técnica</li>
+                            <li><i class="fas fa-check"></i> Plazo según proyecto</li>
+                        </ul>
+                        <a href="index.html#contacto" class="btn btn-full">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acceso a Plataforma -->
+    <section class="precios-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-cube"></i> Acceso a la Plataforma</h2>
+                <p>Accede a nuestro catálogo de assets 3D/PBR listos para producción</p>
+            </div>
+
+            <div class="precios-plataforma-grid">
+                <!-- Indie -->
+                <div class="precio-plataforma-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <h3>Indie</h3>
+                        <p class="precio-desc">Para desarrolladores independientes</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">0</span>
+                            <span class="period">/mes</span>
+                        </div>
+                        <p class="precio-condicion">Gratis para estudios de hasta 6 personas</p>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Hasta 6 miembros del equipo</li>
+                            <li><i class="fas fa-check"></i> Acceso al catálogo completo</li>
+                            <li><i class="fas fa-check"></i> 5 descargas/mes incluidas</li>
+                            <li><i class="fas fa-check"></i> Licencia Personal</li>
+                            <li><i class="fas fa-check"></i> Soporte por email</li>
+                            <li><i class="fas fa-check"></i> Actualizaciones gratuitas</li>
+                        </ul>
+                        <a href="recursos.html" class="btn btn-full btn-outline">Comenzar Gratis</a>
+                    </div>
+                </div>
+
+                <!-- Estudio Pequeño -->
+                <div class="precio-plataforma-card featured">
+                    <div class="precio-badge">Recomendado</div>
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Estudio</h3>
+                        <p class="precio-desc">Para equipos en crecimiento</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">49</span>
+                            <span class="period">/mes</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Hasta 20 miembros del equipo</li>
+                            <li><i class="fas fa-check"></i> Acceso al catálogo completo</li>
+                            <li><i class="fas fa-check"></i> 25 descargas/mes incluidas</li>
+                            <li><i class="fas fa-check"></i> Licencia Comercial</li>
+                            <li><i class="fas fa-check"></i> Soporte prioritario</li>
+                            <li><i class="fas fa-check"></i> Descuentos en escaneos</li>
+                        </ul>
+                        <a href="recursos.html" class="btn btn-full">Suscribirse</a>
+                    </div>
+                </div>
+
+                <!-- Empresa -->
+                <div class="precio-plataforma-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Empresa</h3>
+                        <p class="precio-desc">Para grandes equipos de producción</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">199</span>
+                            <span class="period">/mes</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Miembros ilimitados</li>
+                            <li><i class="fas fa-check"></i> Acceso al catálogo completo</li>
+                            <li><i class="fas fa-check"></i> Descargas ilimitadas</li>
+                            <li><i class="fas fa-check"></i> Licencia Empresarial</li>
+                            <li><i class="fas fa-check"></i> Soporte dedicado 24/7</li>
+                            <li><i class="fas fa-check"></i> Acceso a API incluido</li>
+                        </ul>
+                        <a href="recursos.html" class="btn btn-full">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Access -->
+    <section class="precios-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-code"></i> Acceso a API</h2>
+                <p>Integra nuestro catálogo directamente en tus pipelines de producción</p>
+            </div>
+
+            <div class="precios-api-grid">
+                <!-- API Starter -->
+                <div class="precio-api-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Starter</h3>
+                        <p class="precio-desc">Para proyectos pequeños</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">0</span>
+                            <span class="period">/mes</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> 100 requests/día</li>
+                            <li><i class="fas fa-check"></i> 1 GB ancho de banda/mes</li>
+                            <li><i class="fas fa-check"></i> Endpoints básicos</li>
+                            <li><i class="fas fa-check"></i> Documentación pública</li>
+                            <li><i class="fas fa-times"></i> Soporte técnico</li>
+                            <li><i class="fas fa-times"></i> SLA garantizado</li>
+                        </ul>
+                        <a href="recursos.html#api" class="btn btn-full btn-outline">Obtener Key</a>
+                    </div>
+                </div>
+
+                <!-- API Pro -->
+                <div class="precio-api-card featured">
+                    <div class="precio-badge">Más popular</div>
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Pro</h3>
+                        <p class="precio-desc">Para equipos de producción</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">99</span>
+                            <span class="period">/mes</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> 10.000 requests/día</li>
+                            <li><i class="fas fa-check"></i> 100 GB ancho de banda/mes</li>
+                            <li><i class="fas fa-check"></i> Todos los endpoints</li>
+                            <li><i class="fas fa-check"></i> Documentación completa</li>
+                            <li><i class="fas fa-check"></i> Soporte por email</li>
+                            <li><i class="fas fa-check"></i> 99.5% uptime SLA</li>
+                        </ul>
+                        <a href="recursos.html#api" class="btn btn-full">Suscribirse</a>
+                    </div>
+                </div>
+
+                <!-- API Enterprise -->
+                <div class="precio-api-card">
+                    <div class="precio-header">
+                        <div class="precio-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Enterprise</h3>
+                        <p class="precio-desc">Para grandes volúmenes</p>
+                    </div>
+                    <div class="precio-body">
+                        <div class="precio-amount">
+                            <span class="currency">€</span>
+                            <span class="amount">Personalizado</span>
+                        </div>
+                        <ul class="precio-features">
+                            <li><i class="fas fa-check"></i> Requests ilimitados</li>
+                            <li><i class="fas fa-check"></i> Ancho de banda ilimitado</li>
+                            <li><i class="fas fa-check"></i> Endpoints personalizados</li>
+                            <li><i class="fas fa-check"></i> Integración asistida</li>
+                            <li><i class="fas fa-check"></i> Soporte dedicado 24/7</li>
+                            <li><i class="fas fa-check"></i> 99.9% uptime SLA</li>
+                        </ul>
+                        <a href="index.html#contacto" class="btn btn-full">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabla comparativa -->
+    <section class="precios-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-table"></i> Comparativa de Licencias</h2>
+                <p>Compara las características de cada tipo de licencia</p>
+            </div>
+
+            <div class="tabla-comparativa-container">
+                <table class="tabla-comparativa">
+                    <thead>
+                        <tr>
+                            <th>Característica</th>
+                            <th>Personal</th>
+                            <th>Comercial</th>
+                            <th>Empresarial</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Uso en proyectos personales</td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Uso comercial</td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Proyectos para clientes</td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Modificación del asset</td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Múltiples usuarios</td>
+                            <td>1 usuario</td>
+                            <td>Hasta 20</td>
+                            <td>Ilimitados</td>
+                        </tr>
+                        <tr>
+                            <td>Acceso a API</td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td>Opcional</td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Soporte técnico</td>
+                            <td>Email</td>
+                            <td>Prioritario</td>
+                            <td>Dedicado 24/7</td>
+                        </tr>
+                        <tr>
+                            <td>Actualizaciones gratuitas</td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Assets personalizados</td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td>Opcional</td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                        <tr>
+                            <td>SLA garantizado</td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-times-circle"></i></td>
+                            <td><i class="fas fa-check-circle"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="precios-cta-section">
+        <div class="container">
+            <div class="precios-cta">
+                <h2>¿Necesitas un presupuesto personalizado?</h2>
+                <p>Cada proyecto es único. Contáctanos y te ofreceremos una solución adaptada a tus necesidades específicas.</p>
+                <div class="precios-cta-buttons">
+                    <a href="index.html#contacto" class="btn">
+                        <i class="fas fa-paper-plane"></i> Solicitar Presupuesto
+                    </a>
+                    <a href="recursos.html" class="btn btn-outline">
+                        <i class="fas fa-cube"></i> Ver Catálogo de Assets
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Plataforma de assets 3D/PBR de alta calidad para profesionales de la industria creativa.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="servicios.html#exteriores"><i class="fas fa-chevron-right"></i> Captura en Exteriores</a></li>
+                        <li><a href="servicios.html#interior"><i class="fas fa-chevron-right"></i> Estudio de Escaneado</a></li>
+                        <li><a href="servicios.html#procesado"><i class="fas fa-chevron-right"></i> Procesado de Assets</a></li>
+                        <li><a href="precios.html"><i class="fas fa-chevron-right"></i> Precios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="galery/galery.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> Catálogo</a></li>
+                        <li><a href="recursos.html#api"><i class="fas fa-chevron-right"></i> API</a></li>
+                        <li><a href="precios.html"><i class="fas fa-chevron-right"></i> Precios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="legal/privacidad.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+                        <li><a href="legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos</a></li>
+                        <li><a href="legal/cookies.html"><i class="fas fa-chevron-right"></i> Cookies</a></li>
+                        <li><a href="legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 OmniCapture. Todos los derechos reservados. |
+                    <a href="legal/privacidad.html">Política de Privacidad</a> |
+                    <a href="legal/terminos.html">Términos de Servicio</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

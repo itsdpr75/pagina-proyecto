@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos - OmniCapture</title>
+    <meta name="description" content="Catálogo de assets 3D/PBR, API para desarrolladores y documentación técnica para integración en pipelines de producción.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles-base.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="index.html#como-funciona">Cómo Funciona</a></li>
+                    <li><a href="galery/galery.html">Galería</a></li>
+                    <li><a href="recursos.html" class="active">Recursos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero de Recursos -->
+    <section class="hero-subpage">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Plataforma de Assets</h1>
+                <p>Catálogo de recursos 3D/PBR y API para integración empresarial</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navegación de Recursos -->
+    <section class="recursos-navegacion">
+        <div class="container">
+            <div class="recursos-tabs">
+                <a href="#assets" class="recurso-tab active">
+                    <i class="fas fa-cube"></i>
+                    <span>Assets Públicos</span>
+                </a>
+                <a href="#api" class="recurso-tab">
+                    <i class="fas fa-code"></i>
+                    <span>API</span>
+                </a>
+                <a href="#documentacion" class="recurso-tab">
+                    <i class="fas fa-book"></i>
+                    <span>Documentación</span>
+                </a>
+                <a href="#licencias" class="recurso-tab">
+                    <i class="fas fa-file-contract"></i>
+                    <span>Licencias</span>
+                </a>
+                <a href="#plugins" class="recurso-tab">
+                    <i class="fas fa-puzzle-piece"></i>
+                    <span>Plugins</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assets Públicos -->
+    <section id="assets" class="recurso-seccion active">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-cube"></i> Assets Públicos</h2>
+                <p>Mallas 3D optimizadas y texturas PBR listas para producción</p>
+            </div>
+
+            <div class="assets-filtros">
+                <div class="filtro-group">
+                    <label>Categoría:</label>
+                    <select id="categoria-filtro">
+                        <option value="todos">Todas</option>
+                        <option value="mallas">Mallas 3D</option>
+                        <option value="texturas">Texturas PBR</option>
+                        <option value="atlas">Atlas de Texturas</option>
+                        <option value="mascaras">Máscaras</option>
+                        <option value="brushes">Brushes</option>
+                    </select>
+                </div>
+                <div class="filtro-group">
+                    <label>Formato:</label>
+                    <select id="formato-filtro">
+                        <option value="todos">Todos</option>
+                        <option value="fbx">FBX</option>
+                        <option value="obj">OBJ</option>
+                        <option value="gltf">glTF/GLB</option>
+                        <option value="png">PNG</option>
+                        <option value="exr">EXR</option>
+                    </select>
+                </div>
+                <div class="filtro-group">
+                    <label>Resolución:</label>
+                    <select id="resolucion-filtro">
+                        <option value="todos">Todas</option>
+                        <option value="2k">2K</option>
+                        <option value="4k">4K</option>
+                        <option value="8k">8K</option>
+                        <option value="16k">16K</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="assets-grid">
+                <!-- Asset 1: Malla 3D -->
+                <div class="asset-card">
+                    <div class="asset-image">
+                        <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Modelo 3D escaneado">
+                        <div class="asset-badge">3D Mesh</div>
+                    </div>
+                    <div class="asset-info">
+                        <h3>Modelo Arquitectónico Escaneado</h3>
+                        <p class="asset-desc">Malla 3D optimizada de elemento arquitectónico con texturas PBR completas.</p>
+                        <div class="asset-meta">
+                            <span class="meta-tag"><i class="fas fa-cube"></i> FBX, OBJ</span>
+                            <span class="meta-tag"><i class="fas fa-image"></i> 4K</span>
+                            <span class="meta-tag"><i class="fas fa-layer-group"></i> 8 mapas</span>
+                        </div>
+                        <div class="asset-price">
+                            <span class="price-amount">29.99€</span>
+                            <span class="price-license">Licencia Personal</span>
+                        </div>
+                        <div class="asset-buttons">
+                            <a href="galery/galery.html" class="btn btn-small btn-outline">
+                                <i class="fas fa-eye"></i> Previsualizar
+                            </a>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-shopping-cart"></i> Añadir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 2: Pack PBR -->
+                <div class="asset-card">
+                    <div class="asset-image">
+                        <img src="https://images.unsplash.com/photo-1615672963427-2e38d45292cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Material PBR">
+                        <div class="asset-badge featured">PBR Material</div>
+                    </div>
+                    <div class="asset-info">
+                        <h3>Pack Materiales Industriales</h3>
+                        <p class="asset-desc">Colección de 15 materiales PBR de superficies industriales con 8 mapas cada uno.</p>
+                        <div class="asset-meta">
+                            <span class="meta-tag"><i class="fas fa-images"></i> PNG, EXR</span>
+                            <span class="meta-tag"><i class="fas fa-image"></i> 8K</span>
+                            <span class="meta-tag"><i class="fas fa-box"></i> 15 materiales</span>
+                        </div>
+                        <div class="asset-price">
+                            <span class="price-amount">49.99€</span>
+                            <span class="price-license">Licencia Comercial</span>
+                        </div>
+                        <div class="asset-buttons">
+                            <a href="galery/galery.html" class="btn btn-small btn-outline">
+                                <i class="fas fa-eye"></i> Previsualizar
+                            </a>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-shopping-cart"></i> Añadir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 3: Atlas -->
+                <div class="asset-card">
+                    <div class="asset-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Atlas de texturas">
+                        <div class="asset-badge">Atlas</div>
+                    </div>
+                    <div class="asset-info">
+                        <h3>Atlas de Texturas Urbanas</h3>
+                        <p class="asset-desc">Atlas optimizado con 64 texturas urbanas para rendimiento en tiempo real.</p>
+                        <div class="asset-meta">
+                            <span class="meta-tag"><i class="fas fa-image"></i> PNG</span>
+                            <span class="meta-tag"><i class="fas fa-image"></i> 4K</span>
+                            <span class="meta-tag"><i class="fas fa-th"></i> 64 texturas</span>
+                        </div>
+                        <div class="asset-price">
+                            <span class="price-amount">39.99€</span>
+                            <span class="price-license">Licencia Comercial</span>
+                        </div>
+                        <div class="asset-buttons">
+                            <a href="galery/galery.html" class="btn btn-small btn-outline">
+                                <i class="fas fa-eye"></i> Previsualizar
+                            </a>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-shopping-cart"></i> Añadir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 4: Máscaras -->
+                <div class="asset-card">
+                    <div class="asset-image">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Máscaras PBR">
+                        <div class="asset-badge">Máscaras</div>
+                    </div>
+                    <div class="asset-info">
+                        <h3>Colección de Máscaras PBR</h3>
+                        <p class="asset-desc">Pack de 50 máscaras personalizables para control de materiales PBR.</p>
+                        <div class="asset-meta">
+                            <span class="meta-tag"><i class="fas fa-image"></i> PNG, EXR</span>
+                            <span class="meta-tag"><i class="fas fa-image"></i> 2K-8K</span>
+                            <span class="meta-tag"><i class="fas fa-copy"></i> 50 máscaras</span>
+                        </div>
+                        <div class="asset-price">
+                            <span class="price-amount">19.99€</span>
+                            <span class="price-license">Licencia Personal</span>
+                        </div>
+                        <div class="asset-buttons">
+                            <a href="galery/galery.html" class="btn btn-small btn-outline">
+                                <i class="fas fa-eye"></i> Previsualizar
+                            </a>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-shopping-cart"></i> Añadir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 5: Brushes -->
+                <div class="asset-card">
+                    <div class="asset-image">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Brushes digitales">
+                        <div class="asset-badge">Brushes</div>
+                    </div>
+                    <div class="asset-info">
+                        <h3>Brushes para Pintura Digital</h3>
+                        <p class="asset-desc">Set de brushes para Substance Painter y Photoshop basados en superficies reales.</p>
+                        <div class="asset-meta">
+                            <span class="meta-tag"><i class="fas fa-file"></i> ABC, ABR</span>
+                            <span class="meta-tag"><i class="fas fa-paint-brush"></i> 120 brushes</span>
+                            <span class="meta-tag"><i class="fas fa-check"></i> PBR-ready</span>
+                        </div>
+                        <div class="asset-price">
+                            <span class="price-amount">24.99€</span>
+                            <span class="price-license">Licencia Comercial</span>
+                        </div>
+                        <div class="asset-buttons">
+                            <a href="galery/galery.html" class="btn btn-small btn-outline">
+                                <i class="fas fa-eye"></i> Previsualizar
+                            </a>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-shopping-cart"></i> Añadir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 6: Pack completo -->
+                <div class="asset-card featured">
+                    <div class="asset-image">
+                        <img src="https://images.unsplash.com/photo-1617791160505-6f00504e3519?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pack completo">
+                        <div class="asset-badge featured">Pack Completo</div>
+                    </div>
+                    <div class="asset-info">
+                        <h3>Ultimate PBR Collection</h3>
+                        <p class="asset-desc">Colección completa con 100+ materiales PBR, 20 mallas 3D y herramientas.</p>
+                        <div class="asset-meta">
+                            <span class="meta-tag"><i class="fas fa-box"></i> Todo incluido</span>
+                            <span class="meta-tag"><i class="fas fa-image"></i> Hasta 16K</span>
+                            <span class="meta-tag"><i class="fas fa-star"></i> Premium</span>
+                        </div>
+                        <div class="asset-price">
+                            <span class="price-amount">199.99€</span>
+                            <span class="price-license">Licencia Empresarial</span>
+                        </div>
+                        <div class="asset-buttons">
+                            <a href="galery/galery.html" class="btn btn-small btn-outline">
+                                <i class="fas fa-eye"></i> Previsualizar
+                            </a>
+                            <a href="#" class="btn btn-small">
+                                <i class="fas fa-shopping-cart"></i> Añadir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="assets-cta">
+                <a href="galery/galery.html" class="btn">
+                    <i class="fas fa-th"></i> Ver Galería Completa
+                </a>
+                <a href="#licencias" class="btn btn-outline">
+                    <i class="fas fa-file-contract"></i> Información de Licencias
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Section -->
+    <section id="api" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-code"></i> API para Integración Empresarial</h2>
+                <p>Acceso programático directo al catálogo de assets</p>
+            </div>
+
+            <div class="api-info">
+                <div class="api-descripcion">
+                    <p>Nuestra API RESTful te permite integrar funcionalidades de búsqueda, filtrado y descarga de assets directamente en tus aplicaciones y pipelines de producción.</p>
+
+                    <div class="api-caracteristicas">
+                        <h4><i class="fas fa-check-circle"></i> Características principales:</h4>
+                        <ul>
+                            <li>Autenticación segura mediante tokens JWT</li>
+                            <li>Endpoints para búsqueda y filtrado avanzado</li>
+                            <li>Descarga directa desde CDN global</li>
+                            <li>Webhooks para notificaciones de nuevos assets</li>
+                            <li>Documentación Swagger/OpenAPI completa</li>
+                            <li>SDKs para Python, JavaScript y C#</li>
+                        </ul>
+                    </div>
+
+                    <div class="api-stats">
+                        <div class="stat-item">
+                            <div class="stat-num">99.5%</div>
+                            <div class="stat-label">Uptime garantizado</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">&lt; 200ms</div>
+                            <div class="stat-label">Latencia promedio</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">10Gbps</div>
+                            <div class="stat-label">Ancho de banda CDN</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="api-sidebar">
+                    <div class="api-endpoints">
+                        <h4><i class="fas fa-plug"></i> Endpoints principales:</h4>
+                        <div class="endpoint-list">
+                            <div class="endpoint">
+                                <span class="method get">GET</span>
+                                <code>/api/v1/assets</code>
+                            </div>
+                            <div class="endpoint">
+                                <span class="method get">GET</span>
+                                <code>/api/v1/assets/{id}</code>
+                            </div>
+                            <div class="endpoint">
+                                <span class="method post">POST</span>
+                                <code>/api/v1/search</code>
+                            </div>
+                            <div class="endpoint">
+                                <span class="method get">GET</span>
+                                <code>/api/v1/download/{id}</code>
+                            </div>
+                            <div class="endpoint">
+                                <span class="method post">POST</span>
+                                <code>/api/v1/auth/token</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ejemplo de código -->
+            <section class="api-ejemplo-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2><i class="fas fa-laptop-code"></i> Ejemplos de Integración</h2>
+                        <p>Código de ejemplo para empezar a usar la API en tu lenguaje favorito</p>
+                    </div>
+
+                    <div class="code-example-wrapper">
+                        <div class="code-lang-tabs">
+                            <button class="code-lang-tab active" data-lang="python">
+                                <i class="fab fa-python"></i> Python
+                            </button>
+                            <button class="code-lang-tab" data-lang="javascript">
+                                <i class="fab fa-js"></i> JavaScript
+                            </button>
+                            <button class="code-lang-tab" data-lang="csharp">
+                                <i class="fas fa-code"></i> C# (Unity)
+                            </button>
+                            <button class="code-lang-tab" data-lang="java">
+                                <i class="fab fa-java"></i> Java
+                            </button>
+                            <button class="code-lang-tab" data-lang="go">
+                                <i class="fab fa-golang"></i> Go
+                            </button>
+                            <button class="code-lang-tab" data-lang="c">
+                                <i class="fas fa-c"></i> C
+                            </button>
+                            <button class="code-lang-tab" data-lang="cpp">
+                                <i class="fas fa-code"></i> C++
+                            </button>
+                            <button class="code-lang-tab" data-lang="rust">
+                                <i class="fas fa-cog"></i> Rust
+                            </button>
+                            <button class="code-lang-tab" data-lang="lua">
+                                <i class="fas fa-code"></i> Lua
+                            </button>
+                            <button class="code-lang-tab" data-lang="php">
+                                <i class="fab fa-php"></i> PHP
+                            </button>
+                            <button class="code-lang-tab" data-lang="ruby">
+                                <i class="fab fa-ruby"></i> Ruby
+                            </button>
+                        </div>
+
+                        <div class="code-display" id="api-code-container">
+                            <div class="code-loading">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                <span>Cargando código...</span>
+                            </div>
+                        </div>
+
+                        <div class="code-example-footer">
+                            <p><i class="fas fa-info-circle"></i> ¿Necesitas ejemplos en otro lenguaje? <a href="index.html#contacto">Contáctanos</a></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="api-cta">
+                <h3>¿Listo para integrar?</h3>
+                <p>Regístrate para obtener tu API key y comienza a integrar nuestro catálogo en tus pipelines.</p>
+                <div class="api-botones">
+                    <a href="index.html#contacto" class="btn">
+                        <i class="fas fa-key"></i> Solicitar API Key
+                    </a>
+                    <a href="#documentacion" class="btn btn-outline">
+                        <i class="fas fa-book"></i> Ver Documentación
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentación -->
+    <section id="documentacion" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-book"></i> Documentación Técnica</h2>
+                <p>Guías, tutoriales y especificaciones técnicas</p>
+            </div>
+
+            <div class="documentacion-grid">
+                <!-- Guía de API -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">API Reference</span>
+                            <span class="documento-version">v1.2</span>
+                        </div>
+                    </div>
+                    <h3>Documentación de API</h3>
+                    <p>Referencia completa de todos los endpoints, parámetros y ejemplos de uso de nuestra API REST.</p>
+
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Web interactiva</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Actualizado: Ene 2026</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-language"></i>
+                            <span>Español / Inglés</span>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-external-link-alt"></i> Ver documentación
+                    </a>
+                </div>
+
+                <!-- Guía de integración -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">Guía Práctica</span>
+                            <span class="documento-version">v2.0</span>
+                        </div>
+                    </div>
+                    <h3>Guía de Integración en Pipelines</h3>
+                    <p>Cómo integrar los assets de OmniCapture en Unity, Unreal Engine, Blender y otros motores.</p>
+
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>PDF, 85 páginas</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Actualizado: Dic 2025</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-weight"></i>
+                            <span>12.4 MB</span>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar PDF
+                    </a>
+                </div>
+
+                <!-- Especificaciones PBR -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">Especificaciones</span>
+                            <span class="documento-version">v1.5</span>
+                        </div>
+                    </div>
+                    <h3>Especificaciones de Materiales PBR</h3>
+                    <p>Documentación técnica detallada sobre los mapas PBR generados y sus convenciones de nombres.</p>
+
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>PDF, 45 páginas</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Actualizado: Nov 2025</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-weight"></i>
+                            <span>8.2 MB</span>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar PDF
+                    </a>
+                </div>
+
+                <!-- Tutoriales MeshRoom -->
+                <div class="documento-card">
+                    <div class="documento-header">
+                        <div class="documento-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="documento-meta">
+                            <span class="documento-categoria">Video Tutoriales</span>
+                            <span class="documento-version">v1.0</span>
+                        </div>
+                    </div>
+                    <h3>Tutoriales de MeshRoom</h3>
+                    <p>Serie de videos sobre el uso de AliceVision/MeshRoom para reconstrucción 3D.</p>
+
+                    <div class="documento-detalles">
+                        <div class="detalle-item">
+                            <i class="fas fa-film"></i>
+                            <span>12 videos</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-clock"></i>
+                            <span>4h 30min total</span>
+                        </div>
+                        <div class="detalle-item">
+                            <i class="fas fa-closed-captioning"></i>
+                            <span>Subtítulos ES/EN</span>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-play"></i> Ver tutoriales
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Licencias -->
+    <section id="licencias" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-file-contract"></i> Tipos de Licencia</h2>
+                <p>Licencias flexibles adaptadas a cada tipo de proyecto</p>
+            </div>
+
+            <div class="licencias-grid">
+                <div class="licencia-card">
+                    <div class="licencia-header">
+                        <h3>Personal</h3>
+                        <div class="licencia-price">
+                            <span class="price">Desde 9.99€</span>
+                            <span class="period">por asset</span>
+                        </div>
+                    </div>
+                    <ul class="licencia-features">
+                        <li><i class="fas fa-check"></i> Uso en proyectos personales</li>
+                        <li><i class="fas fa-check"></i> Sin límite de renders</li>
+                        <li><i class="fas fa-check"></i> Modificación del asset</li>
+                        <li><i class="fas fa-check"></i> Soporte por email</li>
+                        <li><i class="fas fa-times"></i> Uso comercial</li>
+                        <li><i class="fas fa-times"></i> Redistribución</li>
+                    </ul>
+                    <a href="#assets" class="btn btn-outline">Ver assets</a>
+                </div>
+
+                <div class="licencia-card featured">
+                    <div class="licencia-badge">Más popular</div>
+                    <div class="licencia-header">
+                        <h3>Comercial</h3>
+                        <div class="licencia-price">
+                            <span class="price">Desde 29.99€</span>
+                            <span class="period">por asset</span>
+                        </div>
+                    </div>
+                    <ul class="licencia-features">
+                        <li><i class="fas fa-check"></i> Todo lo de Personal</li>
+                        <li><i class="fas fa-check"></i> Uso comercial ilimitado</li>
+                        <li><i class="fas fa-check"></i> Proyectos para clientes</li>
+                        <li><i class="fas fa-check"></i> Soporte prioritario</li>
+                        <li><i class="fas fa-check"></i> Actualizaciones gratuitas</li>
+                        <li><i class="fas fa-times"></i> Redistribución como asset</li>
+                    </ul>
+                    <a href="#assets" class="btn">Ver assets</a>
+                </div>
+
+                <div class="licencia-card">
+                    <div class="licencia-header">
+                        <h3>Empresarial</h3>
+                        <div class="licencia-price">
+                            <span class="price">Personalizado</span>
+                            <span class="period">según volumen</span>
+                        </div>
+                    </div>
+                    <ul class="licencia-features">
+                        <li><i class="fas fa-check"></i> Todo lo de Comercial</li>
+                        <li><i class="fas fa-check"></i> Licencias por volumen</li>
+                        <li><i class="fas fa-check"></i> Acceso mediante API</li>
+                        <li><i class="fas fa-check"></i> SLA garantizado</li>
+                        <li><i class="fas fa-check"></i> Soporte dedicado 24/7</li>
+                        <li><i class="fas fa-check"></i> Assets personalizados</li>
+                    </ul>
+                    <a href="index.html#contacto" class="btn btn-outline">Contactar</a>
+                </div>
+            </div>
+
+            <div class="licencias-info">
+                <h4><i class="fas fa-info-circle"></i> Información importante:</h4>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h5><i class="fas fa-copyright"></i> Derechos de uso</h5>
+                        <p>Todos los assets incluyen derechos de uso perpetuo. No hay cuotas recurrentes ni limitaciones temporales.</p>
+                    </div>
+                    <div class="info-item">
+                        <h5><i class="fas fa-sync-alt"></i> Actualizaciones</h5>
+                        <p>Las licencias Comercial y Empresarial incluyen actualizaciones gratuitas del asset comprado.</p>
+                    </div>
+                    <div class="info-item">
+                        <h5><i class="fas fa-ban"></i> Restricciones</h5>
+                        <p>No se permite la redistribución de los assets tal cual, ni su inclusión en productos competitivos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plugins -->
+    <section id="plugins" class="recurso-seccion">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-puzzle-piece"></i> Plugins para Motores</h2>
+                <p>Integra nuestra librería de assets directamente en tu editor</p>
+            </div>
+
+            <div class="plugins-grid">
+                <div class="plugin-card">
+                    <div class="plugin-icon">
+                        <i class="fab fa-unity"></i>
+                    </div>
+                    <h3>Unity Plugin</h3>
+                    <p>Accede y descarga assets desde el editor de Unity. Compatible con Unity 6.0+.</p>
+                    <div class="plugin-meta">
+                        <span><i class="fas fa-download"></i> 106 MB</span>
+                        <span><i class="fas fa-desktop"></i> Windows, Linux</span>
+                    </div>
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar
+                    </a>
+                </div>
+
+                <div class="plugin-card">
+                    <div class="plugin-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Unreal Engine Plugin</h3>
+                    <p>Conecta tu proyecto Unreal con nuestro catálogo. Compatible con UE 5.1+.</p>
+                    <div class="plugin-meta">
+                        <span><i class="fas fa-download"></i> 67 MB</span>
+                        <span><i class="fas fa-desktop"></i> Windows, Linux</span>
+                    </div>
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar
+                    </a>
+                </div>
+
+                <div class="plugin-card">
+                    <div class="plugin-icon">
+                        <i class="fas fa-blender"></i>
+                    </div>
+                    <h3>Blender Add-on</h3>
+                    <p>Importa assets directamente en Blender. Compatible con Blender 4.1+.</p>
+                    <div class="plugin-meta">
+                        <span><i class="fas fa-download"></i> 82 MB</span>
+                        <span><i class="fas fa-desktop"></i> Windows, Linux</span>
+                    </div>
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar
+                    </a>
+                </div>
+
+                <div class="plugin-card">
+                    <div class="plugin-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>O3DE Gem</h3>
+                    <p>Integración con Open 3D Engine. Compatible con O3DE 2.19+.</p>
+                    <div class="plugin-meta">
+                        <span><i class="fas fa-download"></i> 29 MB</span>
+                        <span><i class="fas fa-desktop"></i> Windows, Linux</span>
+                    </div>
+                    <a href="#" class="btn btn-small">
+                        <i class="fas fa-download"></i> Descargar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Plataforma de assets 3D/PBR de alta calidad para profesionales de la industria creativa.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Assets</h3>
+                    <ul class="footer-links">
+                        <li><a href="#assets"><i class="fas fa-chevron-right"></i> Mallas 3D</a></li>
+                        <li><a href="#assets"><i class="fas fa-chevron-right"></i> Texturas PBR</a></li>
+                        <li><a href="#assets"><i class="fas fa-chevron-right"></i> Atlas de Texturas</a></li>
+                        <li><a href="#assets"><i class="fas fa-chevron-right"></i> Máscaras</a></li>
+                        <li><a href="#assets"><i class="fas fa-chevron-right"></i> Brushes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="galery/galery.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+                        <li><a href="#api"><i class="fas fa-chevron-right"></i> API</a></li>
+                        <li><a href="#documentacion"><i class="fas fa-chevron-right"></i> Documentación</a></li>
+                        <li><a href="#plugins"><i class="fas fa-chevron-right"></i> Plugins</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="legal/privacidad.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+                        <li><a href="legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos</a></li>
+                        <li><a href="#licencias"><i class="fas fa-chevron-right"></i> Licencias</a></li>
+                        <li><a href="legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 OmniCapture. Todos los derechos reservados. |
+                    <a href="legal/privacidad.html">Política de Privacidad</a> |
+                    <a href="legal/terminos.html">Términos de Servicio</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+    <script src="js/recursos.js"></script>
+    <script src="js/api-examples.js"></script>
+</body>
+</html>

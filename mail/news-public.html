@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCapture - Novedades</title>
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --secondary: #8b5cf6;
+            --background: #0f172a;
+            --surface: #1e293b;
+            --text: #f1f5f9;
+            --text-secondary: #94a3b8;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+            margin: 0;
+            padding: 0;
+        }
+        
+        .email-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: var(--background);
+        }
+        
+        .email-header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .logo-text {
+            font-size: 2rem;
+            font-weight: 800;
+            color: white;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+        
+        .email-content {
+            padding: 40px 30px;
+            background: var(--surface);
+            margin: 20px;
+            border-radius: 16px;
+        }
+        
+        .badge-new {
+            display: inline-block;
+            background: linear-gradient(135deg, #10b981, #34d399);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            color: white;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgba(14, 165, 233, 0.3);
+        }
+        
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .news-card {
+            background: rgba(15, 23, 42, 0.5);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(51, 65, 85, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .news-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+        
+        .news-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .news-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 10px;
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, rgba(51, 65, 85, 0.8), transparent);
+            margin: 30px 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        
+        .testimonial {
+            background: rgba(14, 165, 233, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 25px 0;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .client-name {
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 15px;
+            text-align: right;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .social-link {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(30, 41, 59, 0.7);
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        @media (max-width: 600px) {
+            .email-content {
+                margin: 10px;
+                padding: 25px 20px;
+            }
+            
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <div class="logo">
+                <div class="logo-text">Omni<span>Capture</span></div>
+            </div>
+            <h1>✨ Novedades de OmniCapture</h1>
+            <p class="tagline">Innovación constante en fotogrametría 3D</p>
+        </div>
+        
+        <div class="email-content">
+            <div class="badge-new">NOVEDAD</div>
+            <h1>Lanzamiento: Plataforma de Visualización 3D en Tiempo Real</h1>
+            <p>Estamos emocionados de anunciar el lanzamiento de nuestra nueva plataforma de visualización 3D en tiempo real, que permite a nuestros clientes interactuar con modelos fotogramétricos directamente desde su navegador.</p>
+            
+            <div class="divider"></div>
+            
+            <h2>📋 Lo más destacado</h2>
+            
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-icon">🚀</div>
+                    <div class="news-title">Nueva Tecnología LiDAR</div>
+                    <p>Hemos incorporado escáneres LiDAR de última generación que aumentan la precisión en un 40%.</p>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-icon">🏆</div>
+                    <div class="news-title">Premio a la Innovación</div>
+                    <p>Reconocidos como "Empresa más Innovadora 2024" en el sector de captura digital.</p>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-icon">🌍</div>
+                    <div class="news-title">Expansión Internacional</div>
+                    <p>Abrimos nueva sede en Latinoamérica para servir mejor a nuestros clientes globales.</p>
+                </div>
+            </div>
+            
+            <h2>📈 Caso de Éxito</h2>
+            <div class="testimonial">
+                <p>"La digitalización del complejo industrial que realizó OmniCapture nos permitió reducir un 30% los costes de mantenimiento predictivo. La precisión milimétrica de sus modelos 3D superó todas nuestras expectativas."</p>
+                <div class="client-name">— Javier López, Director de Operaciones, Industrias Pérez</div>
+            </div>
+            
+            <h2>📅 Próximos Eventos</h2>
+            <ul>
+                <li><strong>20 Nov:</strong> Webinar gratuito: "Fotogrametría para la preservación del patrimonio"</li>
+                <li><strong>25 Nov:</strong> Demostración en vivo de nuestra nueva plataforma</li>
+                <li><strong>30 Nov:</strong> Taller práctico de captura 3D con drones</li>
+            </ul>
+            
+            <div class="divider"></div>
+            
+            <p style="text-align: center;">
+                <a href="https://omnicapture.es/demo" class="btn">Solicitar Demo Gratuita</a>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">▶️</a>
+                <a href="#" class="social-link">💼</a>
+            </div>
+            <p>© 2024 OmniCapture. Transformamos realidad en datos 3D.</p>
+            <p>Calle Innovación 345, Parque Tecnológico, Madrid, España 28034</p>
+            <p><a href="#" style="color: var(--primary);">Darse de baja</a> | <a href="#" style="color: var(--primary);">Actualizar preferencias</a></p>
+        </div>
+    </div>
+</body>
+</html>

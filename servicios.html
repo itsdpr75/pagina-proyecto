@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - OmniCapture</title>
+    <meta name="description" content="Servicios de fotogrametría profesional: captura en exteriores, estudio interior y procesado de assets 3D/PBR.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles-base.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="servicios.html" class="active">Servicios</a></li>
+                    <li><a href="index.html#como-funciona">Cómo Funciona</a></li>
+                    <li><a href="index.html#instalaciones">Instalaciones</a></li>
+                    <li><a href="galery/galery.html">Galería</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                    <li><a href="recursos.html">Assets & API</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero de Servicios -->
+    <section class="hero-subpage">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nuestros Servicios</h1>
+                <p>Soluciones especializadas en captura y procesado fotogramétrico para múltiples industrias</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Detallados -->
+    <section class="detalle-servicios">
+        <div class="container">
+            <!-- Servicio 1: Captura en Exteriores -->
+            <div class="servicio-detalle" id="exteriores">
+                <div class="servicio-header">
+                    <div class="servicio-icono grande">
+                        <i class="fas fa-globe-europe"></i>
+                    </div>
+                    <h2>Captura en Exteriores</h2>
+                    <div class="servicio-badge">Escaneado en Ubicaciones Reales</div>
+                </div>
+                <div class="servicio-contenido">
+                    <div class="servicio-descripcion">
+                        <h3>Escaneado de objetos, estructuras y entornos en ubicaciones reales</h3>
+                        <p>Realizamos captura fotogramétrica profesional en exteriores aprovechando las condiciones óptimas de iluminación natural. Nuestro equipo se desplaza a cualquier ubicación para documentar estructuras, edificios, terrenos y objetos de gran tamaño.</p>
+
+                        <div class="servicio-caracteristicas">
+                            <h4><i class="fas fa-check-circle"></i> Características principales:</h4>
+                            <ul>
+                                <li>Condiciones óptimas: días nublados con luz difusa</li>
+                                <li>Evitamos sombras duras para máxima calidad</li>
+                                <li>Cobertura fotográfica 360 grados completa</li>
+                                <li>Captura desde todos los ángulos posibles</li>
+                                <li>Transmisión automática vía FTP al servidor</li>
+                                <li>Equipamiento portátil de última generación</li>
+                            </ul>
+                        </div>
+
+                        <div class="servicio-tecnologias">
+                            <h4><i class="fas fa-camera"></i> Equipamiento utilizado:</h4>
+                            <div class="tech-badges">
+                                <span class="tech-badge">Cámaras DSLR 45MP+</span>
+                                <span class="tech-badge">Lentes prime de alta gama</span>
+                                <span class="tech-badge">Drones RTK/PPK</span>
+                                <span class="tech-badge">Estabilizadores gimbal</span>
+                                <span class="tech-badge">GPS de precisión</span>
+                                <span class="tech-badge">FTP móvil 5G</span>
+                            </div>
+                        </div>
+
+                        <div class="servicio-casos">
+                            <h4><i class="fas fa-building"></i> Aplicaciones típicas:</h4>
+                            <div class="casos-grid">
+                                <div class="caso">
+                                    <i class="fas fa-landmark"></i>
+                                    <h5>Patrimonio Cultural</h5>
+                                    <p>Documentación de monumentos y sitios históricos</p>
+                                </div>
+                                <div class="caso">
+                                    <i class="fas fa-city"></i>
+                                    <h5>Arquitectura</h5>
+                                    <p>Fachadas, edificios completos y entornos urbanos</p>
+                                </div>
+                                <div class="caso">
+                                    <i class="fas fa-mountain"></i>
+                                    <h5>Topografía</h5>
+                                    <p>Terrenos, canteras y grandes extensiones</p>
+                                </div>
+                                <div class="caso">
+                                    <i class="fas fa-film"></i>
+                                    <h5>Cine y VFX</h5>
+                                    <p>Localizaciones reales para producción digital</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="servicio-sidebar">
+                        <div class="sidebar-card">
+                            <h4><i class="fas fa-info-circle"></i> Información del servicio</h4>
+                            <div class="info-item">
+                                <strong><i class="fas fa-clock"></i> Duración típica:</strong>
+                                <span>1-5 días según proyecto</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-ruler-combined"></i> Precisión:</strong>
+                                <span>Hasta 1-2mm en objeto</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-file-export"></i> Entrega inicial:</strong>
+                                <span>Imágenes RAW + JPG</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-cloud-upload-alt"></i> Transmisión:</strong>
+                                <span>FTP automático en campo</span>
+                            </div>
+                            <a href="index.html#contacto" class="btn btn-full">
+                                <i class="fas fa-paper-plane"></i>Solicitar presupuesto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 2: Estudio de Escaneado Interior -->
+            <div class="servicio-detalle" id="interior">
+                <div class="servicio-header">
+                    <div class="servicio-icono grande">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h2>Estudio de Escaneado Interior</h2>
+                    <div class="servicio-badge">Máximo Detalle Controlado</div>
+                </div>
+                <div class="servicio-contenido">
+                    <div class="servicio-descripcion">
+                        <h3>Cubo de captura con iluminación difusa controlada y múltiples cámaras sincronizadas</h3>
+                        <p>Nuestro estudio especializado cuenta con un cubo de captura diseñado específicamente para objetos pequeños y medianos que requieren el máximo nivel de detalle. Control total de todas las variables para resultados consistentes.</p>
+
+                        <div class="servicio-caracteristicas">
+                            <h4><i class="fas fa-check-circle"></i> Características principales:</h4>
+                            <ul>
+                                <li>Iluminación difusa completamente controlada</li>
+                                <li>Múltiples cámaras sincronizadas (8 puntos de vista)</li>
+                                <li>Especializado en objetos pequeños y medianos</li>
+                                <li>Control total de iluminación, ángulos y distancia focal</li>
+                                <li>Fondo infinito para aislamiento perfecto</li>
+                                <li>Reproducibilidad garantizada para series</li>
+                            </ul>
+                        </div>
+
+                        <div class="servicio-tecnologias">
+                            <h4><i class="fas fa-lightbulb"></i> Equipamiento del estudio:</h4>
+                            <div class="tech-badges">
+                                <span class="tech-badge">Cubo 3x3x3m</span>
+                                <span class="tech-badge">8 cámaras sincronizadas</span>
+                                <span class="tech-badge">Iluminación LED regulable</span>
+                                <span class="tech-badge">Plataforma giratoria</span>
+                                <span class="tech-badge">Fondo infinito</span>
+                                <span class="tech-badge">Control computerizado</span>
+                            </div>
+                        </div>
+
+                        <div class="servicio-casos">
+                            <h4><i class="fas fa-box-open"></i> Objetos ideales:</h4>
+                            <div class="casos-grid">
+                                <div class="caso">
+                                    <i class="fas fa-shoe-prints"></i>
+                                    <h5>Calzado y Moda</h5>
+                                    <p>Zapatos, bolsos, accesorios</p>
+                                </div>
+                                <div class="caso">
+                                    <i class="fas fa-utensils"></i>
+                                    <h5>Alimentación</h5>
+                                    <p>Productos alimenticios y packaging</p>
+                                </div>
+                                <div class="caso">
+                                    <i class="fas fa-gamepad"></i>
+                                    <h5>Props y Assets</h5>
+                                    <p>Objetos para videojuegos y cine</p>
+                                </div>
+                                <div class="caso">
+                                    <i class="fas fa-gem"></i>
+                                    <h5>Joyería</h5>
+                                    <p>Piezas pequeñas con alto detalle</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="servicio-sidebar">
+                        <div class="sidebar-card">
+                            <h4><i class="fas fa-sliders-h"></i> Especificaciones técnicas</h4>
+                            <div class="info-item">
+                                <strong><i class="fas fa-expand-arrows-alt"></i> Tamaño máximo:</strong>
+                                <span>1.5m x 1.5m x 1.5m</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-camera"></i> Resolución:</strong>
+                                <span>Hasta 0.1mm por pixel</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-layer-group"></i> Cámaras:</strong>
+                                <span>8 puntos sincronizados</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-lightbulb"></i> Iluminación:</strong>
+                                <span>LED CRI 95+ regulable</span>
+                            </div>
+                            <a href="index.html#contacto" class="btn btn-full">
+                                <i class="fas fa-calendar-alt"></i>Reservar sesión
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 3: Procesado y Generación de Assets -->
+            <div class="servicio-detalle" id="procesado">
+                <div class="servicio-header">
+                    <div class="servicio-icono grande">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h2>Procesado y Generación de Assets</h2>
+                    <div class="servicio-badge">Pipeline Profesional</div>
+                </div>
+                <div class="servicio-contenido">
+                    <div class="servicio-descripcion">
+                        <h3>Pipeline principal basado en AliceVision con interfaz MeshRoom</h3>
+                        <p>Transformamos las imágenes capturadas en assets 3D/PBR listos para producción. Nuestro pipeline profesional combina software especializado y herramientas propias para generar resultados de la más alta calidad.</p>
+
+                        <div class="servicio-caracteristicas">
+                            <h4><i class="fas fa-check-circle"></i> Dos líneas de producción:</h4>
+                            <div class="lineas-produccion">
+                                <div class="linea-card">
+                                    <h5><i class="fas fa-cube"></i> Mallas 3D Completas</h5>
+                                    <p>Reconstrucción 3D completa a partir de imágenes con todos los mapas PBR generados:</p>
+                                    <ul>
+                                        <li>Normal Map</li>
+                                        <li>Ambient Occlusion</li>
+                                        <li>Roughness</li>
+                                        <li>Metallic</li>
+                                        <li>Specular</li>
+                                    </ul>
+                                </div>
+                                <div class="linea-card">
+                                    <h5><i class="fas fa-image"></i> Materiales 2D PBR</h5>
+                                    <p>Generación de materiales desde superficies planas con pipeline de 3 fases:</p>
+                                    <ul>
+                                        <li>Fase 1: Procesado en Blender</li>
+                                        <li>Fase 2: Material Maker</li>
+                                        <li>Fase 3: Exportación multi-formato</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="servicio-proceso">
+                            <h4><i class="fas fa-cogs"></i> Pipeline detallado:</h4>
+                            <div class="pipeline-steps">
+                                <div class="pipeline-step">
+                                    <div class="step-header">
+                                        <div class="step-number">1</div>
+                                        <h5>Procesado en Blender</h5>
+                                    </div>
+                                    <div class="step-maps">
+                                        <span class="map-badge">Albedo</span>
+                                        <span class="map-badge">Normal</span>
+                                        <span class="map-badge">Displacement</span>
+                                        <span class="map-badge">Tessellation</span>
+                                        <span class="map-badge">Ambient Occlusion</span>
+                                        <span class="map-badge">Cavity</span>
+                                    </div>
+                                </div>
+                                <div class="pipeline-step">
+                                    <div class="step-header">
+                                        <div class="step-number">2</div>
+                                        <h5>Generación en Material Maker</h5>
+                                    </div>
+                                    <div class="step-maps">
+                                        <span class="map-badge">Specular</span>
+                                        <span class="map-badge">Anisotropy</span>
+                                        <span class="map-badge">Metalness</span>
+                                        <span class="map-badge">Roughness</span>
+                                    </div>
+                                </div>
+                                <div class="pipeline-step">
+                                    <div class="step-header">
+                                        <div class="step-number">3</div>
+                                        <h5>Exportación Multi-Formato</h5>
+                                    </div>
+                                    <div class="step-info">
+                                        <p><strong>Resoluciones:</strong> 256p, 512p, 1K, 2K, 4K, 8K, 16K</p>
+                                        <p><strong>Formatos:</strong> PNG, JPG, BMP, TGA, EXR</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="servicio-tecnologias">
+                            <h4><i class="fas fa-tools"></i> Software utilizado:</h4>
+                            <div class="tech-badges">
+                                <span class="tech-badge">AliceVision</span>
+                                <span class="tech-badge">MeshRoom</span>
+                                <span class="tech-badge">Blender</span>
+                                <span class="tech-badge">Material Maker</span>
+                                <span class="tech-badge">Herramientas propias</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="servicio-sidebar">
+                        <div class="sidebar-card">
+                            <h4><i class="fas fa-download"></i> Formatos de entrega</h4>
+                            <div class="info-item">
+                                <strong><i class="fas fa-cube"></i> Mallas 3D:</strong>
+                                <span>FBX, OBJ, glTF/GLB</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-image"></i> Texturas:</strong>
+                                <span>PNG, JPG, BMP, TGA, EXR</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-expand-arrows-alt"></i> Resoluciones:</strong>
+                                <span>256p hasta 16K</span>
+                            </div>
+                            <div class="info-item">
+                                <strong><i class="fas fa-layer-group"></i> Mapas PBR:</strong>
+                                <span>8 mapas completos</span>
+                            </div>
+                            <a href="recursos.html" class="btn btn-full">
+                                <i class="fas fa-cube"></i>Ver catálogo de assets
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Section -->
+    <section class="api-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-code"></i> API para Integración Empresarial</h2>
+                <p>Acceso programático directo a nuestro catálogo de assets</p>
+            </div>
+            <div class="api-content">
+                <div class="api-description">
+                    <p>Nuestra API REST permite integración directa con vuestros pipelines de producción. Autenticación segura mediante tokens y endpoints optimizados para búsqueda, filtrado y descarga de assets.</p>
+                    
+                    <div class="api-features">
+                        <div class="api-feature">
+                            <i class="fas fa-key"></i>
+                            <h4>Autenticación Segura</h4>
+                            <p>Tokens JWT con renovación automática</p>
+                        </div>
+                        <div class="api-feature">
+                            <i class="fas fa-search"></i>
+                            <h4>Búsqueda Avanzada</h4>
+                            <p>Filtros por categoría, formato, resolución</p>
+                        </div>
+                        <div class="api-feature">
+                            <i class="fas fa-download"></i>
+                            <h4>Descarga Directa</h4>
+                            <p>CDN global para máxima velocidad</p>
+                        </div>
+                        <div class="api-feature">
+                            <i class="fas fa-book"></i>
+                            <h4>Documentación</h4>
+                            <p>Guías completas y ejemplos de código</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="api-code">
+                    <h4>Ejemplo de uso:</h4>
+                    <pre><code class="language-python"># Ejemplo de integración con API OmniCapture
+import requests
+
+API_KEY = "tu_api_key"
+BASE_URL = "https://api.omnicapture.com/v1"
+
+# Buscar assets por categoría
+response = requests.get(
+    f"{BASE_URL}/assets",
+    headers={"Authorization": f"Bearer {API_KEY}"},
+    params={"category": "pbr-materials", "resolution": "4K"}
+)
+
+assets = response.json()
+for asset in assets:
+    print(f"{asset['name']} - {asset['format']}")</code></pre>
+                </div>
+                <div class="api-cta">
+                    <a href="recursos.html#api" class="btn">
+                        <i class="fas fa-book"></i> Ver Documentación API
+                    </a>
+                    <a href="index.html#contacto" class="btn btn-outline">
+                        <i class="fas fa-key"></i> Solicitar API Key
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Especialistas en fotogrametría profesional con tecnología de vanguardia y equipo humano cualificado.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="#exteriores"><i class="fas fa-chevron-right"></i> Captura en Exteriores</a></li>
+                        <li><a href="#interior"><i class="fas fa-chevron-right"></i> Estudio de Escaneado</a></li>
+                        <li><a href="#procesado"><i class="fas fa-chevron-right"></i> Procesado de Assets</a></li>
+                        <li><a href="#api"><i class="fas fa-chevron-right"></i> API Empresarial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="galery/galery.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> Catálogo</a></li>
+                        <li><a href="recursos.html#api"><i class="fas fa-chevron-right"></i> API</a></li>
+                        <li><a href="index.html#como-funciona"><i class="fas fa-chevron-right"></i> Cómo Funciona</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="legal/privacidad.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+                        <li><a href="legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos</a></li>
+                        <li><a href="legal/cookies.html"><i class="fas fa-chevron-right"></i> Cookies</a></li>
+                        <li><a href="legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 OmniCapture. Todos los derechos reservados. |
+                    <a href="legal/privacidad.html">Política de Privacidad</a> |
+                    <a href="legal/terminos.html">Términos de Servicio</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

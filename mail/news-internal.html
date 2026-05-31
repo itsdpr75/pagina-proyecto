@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCapture - Noticias Internas</title>
+    <style>
+        /* Estilos basados en styles-base.css optimizados para email */
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --secondary: #8b5cf6;
+            --background: #0f172a;
+            --surface: #1e293b;
+            --text: #f1f5f9;
+            --text-secondary: #94a3b8;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+            margin: 0;
+            padding: 0;
+        }
+        
+        .email-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: var(--background);
+        }
+        
+        .email-header {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.9) 100%);
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .email-content {
+            padding: 40px 30px;
+            background: var(--surface);
+            margin: 20px;
+            border-radius: 16px;
+            border: 1px solid rgba(51, 65, 85, 0.5);
+        }
+        
+        .badge-internal {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--secondary), #a78bfa);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: white;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        
+        .highlight {
+            background: rgba(14, 165, 233, 0.1);
+            border-left: 4px solid var(--primary);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: rgba(15, 23, 42, 0.5);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, rgba(51, 65, 85, 0.8), transparent);
+            margin: 30px 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            .email-content {
+                margin: 10px;
+                padding: 25px 20px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <div class="logo">
+                <div class="logo-text">Omni<span>Capture</span></div>
+            </div>
+            <h1>📰 Noticias Internas</h1>
+            <div class="badge-internal">Confidencial - Uso Interno</div>
+        </div>
+        
+        <div class="email-content">
+            <p><strong>Fecha:</strong> 15 de noviembre de 2024</p>
+            <p><strong>De:</strong> Dirección General</p>
+            <p><strong>Para:</strong> Equipo OmniCapture</p>
+            
+            <div class="divider"></div>
+            
+            <h2>🚀 Nuevos Proyectos y Logros</h2>
+            <p>Querido equipo, estamos emocionados de compartir algunas noticias importantes sobre nuestro crecimiento y los nuevos proyectos que estamos emprendiendo.</p>
+            
+            <div class="highlight">
+                <strong>¡Hito alcanzado!</strong> Este mes hemos superado los 150 proyectos completados con satisfacción del cliente del 98.7%.
+            </div>
+            
+            <h2>📊 Resumen del Trimestre</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">+42%</div>
+                    <p>Crecimiento en proyectos de fotogrametría industrial</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">28</div>
+                    <p>Nuevos clientes corporativos</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">99.2%</div>
+                    <p>Precisión promedio en capturas</p>
+                </div>
+            </div>
+            
+            <h2>👥 Nuevas Incorporaciones</h2>
+            <p>Damos la bienvenida a 3 nuevos miembros del equipo:</p>
+            <ul>
+                <li><strong>María González</strong> - Especialista en Procesamiento LiDAR</li>
+                <li><strong>Carlos Ruiz</strong> - Ingeniero de Software 3D</li>
+                <li><strong>Ana Torres</strong> - Coordinadora de Proyectos Internacionales</li>
+            </ul>
+            
+            <h2>🏆 Reconocimientos</h2>
+            <p>Felicitaciones a <strong>Laura Martínez</strong> por su excelente trabajo en el proyecto de digitalización del patrimonio histórico de Sevilla, que ha recibido elogios del cliente y será presentado en el próximo congreso internacional.</p>
+            
+            <h2>📅 Próximos Eventos</h2>
+            <ul>
+                <li><strong>25 Nov:</strong> Taller interno de nuevas técnicas de fotogrametría</li>
+                <li><strong>30 Nov:</strong> Celebración de fin de trimestre</li>
+                <li><strong>5 Dic:</strong> Presentación de nuevos equipos de captura</li>
+            </ul>
+            
+            <div class="divider"></div>
+            
+            <p style="text-align: center;">
+                <a href="https://intranet.omnicapture.es" class="btn">Acceder a la Intranet</a>
+            </p>
+            
+            <p style="font-style: italic; color: var(--text-secondary); margin-top: 30px;">
+                "La innovación distingue a los líderes de los seguidores." - Steve Jobs
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 OmniCapture. Todos los derechos reservados.</p>
+            <p>Este correo es confidencial y está destinado únicamente al personal de OmniCapture.</p>
+            <p>Calle Innovación 345, Parque Tecnológico, Madrid, España 28034</p>
+        </div>
+    </div>
+</body>
+</html>

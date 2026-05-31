@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCapture - Explorador de Assets 3D</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles-base.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="../media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html#inicio">Inicio</a></li>
+                    <li><a href="../index.html#nosotros">Nosotros</a></li>
+                    <li><a href="../index.html#servicios">Servicios</a></li>
+                    <li><a href="../index.html#galeria">Galería</a></li>
+                    <li><a href="../index.html#equipo">Equipo</a></li>
+                    <li><a href="../index.html#contacto">Contacto</a></li>
+                    <li><a href="galery.html" class="floating active">Explorador 3D</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section para Galería -->
+    <section class="hero gallery-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Explorador de Assets 3D</h1>
+                <p>Accede a nuestra biblioteca completa de modelos fotogramétricos de alta precisión para diversos sectores industriales</p>
+                <div class="search-bar-hero">
+                    <input type="text" id="search-input-hero" placeholder="Buscar modelo 3D...">
+                    <button id="search-button-hero"><i class="fas fa-search"></i> Buscar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container gallery-main-container">
+        <div class="sidebar">
+            <div class="filter-box">
+                <div class="filter-header">
+                    <h3><i class="fas fa-filter"></i> Filtros</h3>
+                    <button id="clear-filters" class="clear-btn">Limpiar</button>
+                </div>
+                <div class="filter-section">
+                    <h4>Categorías</h4>
+                    <div id="categories-container" class="filter-options">
+                        <!-- Las categorías se cargarán dinámicamente aquí -->
+                    </div>
+                </div>
+                
+                <div class="filter-section">
+                    <h4>Tags</h4>
+                    <div id="tags-container" class="filter-options">
+                        <!-- Los tags se cargarán dinámicamente aquí -->
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h4>Precisión</h4>
+                    <div class="precision-options">
+                        <button class="precision-btn" data-precision="high">Alta</button>
+                        <button class="precision-btn" data-precision="medium">Media</button>
+                        <button class="precision-btn" data-precision="low">Baja</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-box">
+                <h3><i class="fas fa-chart-bar"></i> Estadísticas</h3>
+                <div class="stats-content">
+                    <div class="stat-item">
+                        <span class="stat-label">Total Assets:</span>
+                        <span class="stat-value" id="total-assets">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">3D Capturados:</span>
+                        <span class="stat-value" id="total-3d">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">LiDAR:</span>
+                        <span class="stat-value" id="total-lidar">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="controls-bar">
+                <div class="search-container">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="search-input" placeholder="Buscar por nombre, descripción o tags...">
+                    </div>
+                    <button id="search-button" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                
+                <div class="view-controls">
+                    <div class="view-toggle-group">
+                        <span>Vista:</span>
+                        <button id="grid-view" class="view-toggle active" title="Vista en cuadrícula">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button id="list-view" class="view-toggle" title="Vista en lista">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="items-per-page">
+                        <span>Mostrar:</span>
+                        <button class="page-size-btn active" data-size="12">12</button>
+                        <button class="page-size-btn" data-size="24">24</button>
+                        <button class="page-size-btn" data-size="48">48</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="results-header">
+                <div class="results-info">
+                    <h3><i class="fas fa-cube"></i> Assets Disponibles</h3>
+                    <span id="results-count" class="results-count">0 resultados encontrados</span>
+                </div>
+                <div class="sort-options">
+                    <div class="sort-wrapper">
+                        <i class="fas fa-sort-amount-down"></i>
+                        <select id="sort-select">
+                            <option value="date-desc">Más reciente</option>
+                            <option value="date-asc">Más antiguo</option>
+                            <option value="title-asc">Nombre (A-Z)</option>
+                            <option value="title-desc">Nombre (Z-A)</option>
+                            <option value="precision-desc">Mayor precisión</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="results-container grid-view" id="results-container">
+                <!-- Los resultados se cargarán dinámicamente aquí -->
+            </div>
+            
+            <div class="pagination" id="pagination">
+                <button id="prev-page" class="page-btn" disabled>
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="page-numbers" id="page-numbers">
+                    <!-- Los números de página se generarán dinámicamente -->
+                </div>
+                <button id="next-page" class="page-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="download-section">
+                <h3><i class="fas fa-download"></i> Formatos Disponibles</h3>
+                <div class="formats-grid">
+                    <div class="format-item">
+                        <i class="fas fa-file-export"></i>
+                        <span>OBJ</span>
+                    </div>
+                    <div class="format-item">
+                        <i class="fas fa-file-export"></i>
+                        <span>FBX</span>
+                    </div>
+                    <div class="format-item">
+                        <i class="fas fa-file-export"></i>
+                        <span>GLTF/GLB</span>
+                    </div>
+                    <div class="format-item">
+                        <i class="fas fa-file-export"></i>
+                        <span>PLY</span>
+                    </div>
+                    <div class="format-item">
+                        <i class="fas fa-file-export"></i>
+                        <span>STL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup para detalles -->
+    <div id="popup-overlay" class="popup-overlay">
+        <div class="popup-container">
+            <div class="popup-header">
+                <div class="popup-header-content">
+                    <h2 id="popup-title"></h2>
+                    <div class="popup-meta">
+                        <span class="popup-category" id="popup-category"></span>
+                        <span class="popup-date" id="popup-date"></span>
+                    </div>
+                </div>
+                <button id="close-popup" class="popup-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="popup-content" class="popup-content">
+                <!-- El contenido del popup se cargará dinámicamente aquí -->
+            </div>
+            <div class="popup-footer">
+                <button class="popup-action-btn">
+                    <i class="fas fa-download"></i> Descargar Modelo
+                </button>
+                <button class="popup-action-btn">
+                    <i class="fas fa-eye"></i> Vista 3D
+                </button>
+                <button class="popup-action-btn">
+                    <i class="fas fa-share-alt"></i> Compartir
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="../media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Pioneros en soluciones de fotogrametría profesional con un compromiso inquebrantable con la precisión y la innovación. Transformamos la realidad en datos accionables.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="../servicios.html"><i class="fas fa-chevron-right"></i> Fotogrametría Aérea</a></li>
+                        <li><a href="../servicios.html"><i class="fas fa-chevron-right"></i> Escaneo Terrestre LiDAR</a></li>
+                        <li><a href="../servicios.html"><i class="fas fa-chevron-right"></i> Modelos 3D Industriales</a></li>
+                        <li><a href="../servicios.html"><i class="fas fa-chevron-right"></i> Análisis de Cambios</a></li>
+                        <li><a href="../servicios.html"><i class="fas fa-chevron-right"></i> Plataforma Web 3D</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="galery.html"><i class="fas fa-chevron-right"></i> Explorador de Recursos</a></li>
+                        <li><a href="../recursos.html"><i class="fas fa-chevron-right"></i> Documentación Técnica</a></li>
+                        <li><a href="../recursos.html"><i class="fas fa-chevron-right"></i> Casos de Éxito</a></li>
+                        <li><a href="../recursos.html"><i class="fas fa-chevron-right"></i> Webinars y Tutoriales</a></li>
+                        <li><a href="../recursos.html"><i class="fas fa-chevron-right"></i> API de Desarrollo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="../legal/privacidad.html"><i class="fas fa-chevron-right"></i> Política de Privacidad</a></li>
+                        <li><a href="../legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos de Servicio</a></li>
+                        <li><a href="../legal/cookies.html"><i class="fas fa-chevron-right"></i> Cookies</a></li>
+                        <li><a href="../legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                        <li><a href="../legal/calidad.html"><i class="fas fa-chevron-right"></i> Política de Calidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 OmniCapture. Todos los derechos reservados. | 
+                    <a href="../legal/privacidad.html">Política de Privacidad</a> | 
+                    <a href="../legal/terminos.html">Términos de Servicio</a> | 
+                    <a href="galery.html">Explorador de Recursos 3D</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/index.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniCapture - Fotogrametría Profesional y Assets 3D/PBR</title>
+    <meta name="description" content="Digitalizamos el mundo real mediante fotogrametría de alta precisión. Assets 3D/PBR listos para producción en cualquier pipeline creativo.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles-base.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                    <div class="logo-text">Omni<span>Capture</span></div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#como-funciona">Cómo Funciona</a></li>
+                    <li><a href="#instalaciones">Instalaciones</a></li>
+                    <li><a href="galery/galery.html">Galería</a></li>
+                    <li><a href="precios.html">Precios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="recursos.html" class="floating">Assets & API</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transformamos Realidad en Datos 3D</h1>
+                <p>Digitalizamos el mundo real mediante fotogrametría de alta precisión y ofrecemos recursos listos para producción en cualquier pipeline creativo</p>
+                <div class="hero-buttons">
+                    <a href="recursos.html" class="btn">
+                        <i class="fas fa-cube"></i> Explorar Assets
+                    </a>
+                    <a href="#contacto" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Contacto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acerca de -->
+    <section id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre OmniCapture</h2>
+                <p>Líderes en soluciones de fotogrametría profesional y generación de assets digitales 3D/PBR</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-info-box">
+                        <h3>Excelencia en Captura Digital</h3>
+                        <p>En OmniCapture, combinamos tecnología de vanguardia con expertise profesional para ofrecer servicios de fotogrametría que superan las expectativas. Nuestra misión es digitalizar el mundo real mediante fotogrametría de alta precisión.</p>
+                        <p>Ofrecemos <span class="highlight">recursos listos para producción</span> en cualquier pipeline creativo, desde estudios independientes hasta grandes empresas AAA. Nuestro pipeline principal está basado en AliceVision con interfaz MeshRoom.</p>
+                        <p>Trabajamos con estándares rigurosos de calidad, generando mallas 3D completas y materiales PBR físicamente basados con mapas de Normal, Ambient Occlusion, Roughness, Metallic y Specular.</p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card-layered">
+                            <div class="stat-card-bg"></div>
+                            <div class="stat-card-content">
+                                <div class="stat-number">8K+</div>
+                                <div class="stat-label">Resolución máxima</div>
+                            </div>
+                        </div>
+                        <div class="stat-card-layered">
+                            <div class="stat-card-bg"></div>
+                            <div class="stat-card-content">
+                                <div class="stat-number">6</div>
+                                <div class="stat-label">Formatos de exportación</div>
+                            </div>
+                        </div>
+                        <div class="stat-card-layered">
+                            <div class="stat-card-bg"></div>
+                            <div class="stat-card-content">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">PBR Físicamente basado</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1561070791-37d63a642353?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Equipo de fotogrametría en acción">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Soluciones especializadas en captura y procesado fotogramétrico</p>
+            </div>
+            <div class="services-grid">
+                <!-- Servicio 1: Captura en exteriores -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe-europe"></i>
+                    </div>
+                    <h3>Captura en Exteriores</h3>
+                    <p>Escaneado de objetos, estructuras y entornos en ubicaciones reales con condiciones óptimas de luz difusa.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Cobertura fotográfica 360°</li>
+                        <li><i class="fas fa-check"></i> Todos los ángulos posibles</li>
+                        <li><i class="fas fa-check"></i> Transmisión FTP automática</li>
+                        <li><i class="fas fa-check"></i> Luz natural controlada</li>
+                    </ul>
+                    <a href="servicios.html#exteriores" class="btn">Más información</a>
+                </div>
+
+                <!-- Servicio 2: Estudio interior -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Estudio de Escaneado Interior</h3>
+                    <p>Cubo de captura con iluminación difusa controlada y múltiples cámaras sincronizadas para máximo detalle.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Objetos pequeños y medianos</li>
+                        <li><i class="fas fa-check"></i> Iluminación controlada</li>
+                        <li><i class="fas fa-check"></i> Cámaras sincronizadas</li>
+                        <li><i class="fas fa-check"></i> Máximo nivel de detalle</li>
+                    </ul>
+                    <a href="servicios.html#interior" class="btn">Más información</a>
+                </div>
+
+                <!-- Servicio 3: Procesado -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Procesado y Assets</h3>
+                    <p>Generación de assets 3D/PBR mediante pipeline profesional con AliceVision, Blender y Material Maker.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Mallas 3D completas</li>
+                        <li><i class="fas fa-check"></i> Mapas PBR (8 mapas)</li>
+                        <li><i class="fas fa-check"></i> Hasta 16K de resolución</li>
+                        <li><i class="fas fa-check"></i> Múltiples formatos</li>
+                    </ul>
+                    <a href="servicios.html#procesado" class="btn">Más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona -->
+    <section id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cómo Funciona</h2>
+                <p>Nuestro flujo de trabajo de 6 pasos para resultados excepcionales</p>
+            </div>
+            <div class="workflow-timeline">
+                <div class="workflow-step">
+                    <div class="step-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="step-number">1</div>
+                    <h3>Captura</h3>
+                    <p>Fotografía profesional en exteriores o estudio controlado con equipamiento de última generación.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="step-number">2</div>
+                    <h3>Transmisión</h3>
+                    <p>Envío seguro de imágenes vía FTP a nuestro servidor central para procesamiento.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <div class="step-number">3</div>
+                    <h3>Procesado</h3>
+                    <p>Reconstrucción 3D con AliceVision/MeshRoom generando malla y texturas base.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <div class="step-number">4</div>
+                    <h3>Post-producción</h3>
+                    <p>Refinado en Blender y generación de mapas PBR en Material Maker.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <div class="step-number">5</div>
+                    <h3>Exportación</h3>
+                    <p>Herramienta propia para múltiples resoluciones (256p-16K) y formatos.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <div class="step-number">6</div>
+                    <h3>Publicación</h3>
+                    <p>Disponibilidad inmediata en plataforma web y API para descarga.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instalaciones -->
+    <section id="instalaciones" class="instalaciones-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestras Instalaciones</h2>
+                <p>Equipamiento profesional para captura y procesado de alta calidad</p>
+            </div>
+            <div class="instalaciones-grid">
+                <div class="instalacion-card">
+                    <div class="instalacion-image">
+                        <img src="https://images.unsplash.com/photo-1590247813693-5541d1c609fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estudio de captura interior">
+                        <div class="instalacion-overlay">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                    </div>
+                    <div class="instalacion-info">
+                        <h3>Cubo de Captura</h3>
+                        <p>Estudio interior con iluminación difusa controlada y múltiples cámaras sincronizadas para objetos pequeños y medianos.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Iluminación LED regulable</li>
+                            <li><i class="fas fa-check"></i> 8 cámaras sincronizadas</li>
+                            <li><i class="fas fa-check"></i> Fondo infinito</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="instalacion-card">
+                    <div class="instalacion-image">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Servidores de procesamiento">
+                        <div class="instalacion-overlay">
+                            <i class="fas fa-server"></i>
+                        </div>
+                    </div>
+                    <div class="instalacion-info">
+                        <h3>Centro de Procesamiento</h3>
+                        <p>Servidores dedicados para procesamiento fotogramétrico con GPU de última generación.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Cluster de renderizado</li>
+                            <li><i class="fas fa-check"></i> 10TB almacenamiento</li>
+                            <li><i class="fas fa-check"></i> FTP seguro 24/7</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="instalacion-card">
+                    <div class="instalacion-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oficinas OmniCapture">
+                        <div class="instalacion-overlay">
+                            <i class="fas fa-building"></i>
+                        </div>
+                    </div>
+                    <div class="instalacion-info">
+                        <h3>Oficinas y Desarrollo</h3>
+                        <p>Espacios de trabajo para nuestro equipo de desarrollo y atención al cliente.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Soporte técnico dedicado</li>
+                            <li><i class="fas fa-check"></i> Salas de reuniones</li>
+                            <li><i class="fas fa-check"></i> Área de I+D</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clientes -->
+    <section id="clientes" class="clientes-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Perfil de Clientes</h2>
+                <p>Soluciones adaptadas a cada tipo de estudio y empresa</p>
+            </div>
+            <div class="clientes-grid">
+                <div class="cliente-card">
+                    <div class="cliente-icon">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <h3>Estudios Indie</h3>
+                    <p>Assets asequibles y listos para usar con licencias flexibles para proyectos de bajo presupuesto. Recursos optimizados para Unity y Unreal Engine.</p>
+                </div>
+                <div class="cliente-card">
+                    <div class="cliente-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Estudios Medianos</h3>
+                    <p>Packs de assets especializados por categoría con soporte técnico prioritario y posibilidad de encargos personalizados.</p>
+                </div>
+                <div class="cliente-card">
+                    <div class="cliente-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Empresas AAA</h3>
+                    <p>Integración mediante API en pipelines de producción, licencias corporativas, servicios de escaneado a medida y SLA garantizado.</p>
+                </div>
+            </div>
+            <div class="clientes-cta">
+                <a href="precios.html" class="btn">
+                    <i class="fas fa-tag"></i> Ver Precios y Planes
+                </a>
+                <a href="recursos.html" class="btn btn-outline">
+                    <i class="fas fa-cube"></i> Explorar Assets
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contáctanos</h2>
+                <p>¿Listo para transformar tu proyecto con nuestra tecnología de fotogrametría?</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Correo Electrónico</h3>
+                            <p>contacto@omnicapture.com</p>
+                            <p>soporte@omnicapture.com (API)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Horario de Atención</h3>
+                            <p>Lunes - Viernes: 9:00 - 18:00 CET</p>
+                            <p>Soporte API: 24/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Recursos</h3>
+                            <p>Explora nuestro catálogo de assets</p>
+                            <p>Documentación API disponible</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tipo">Tipo de consulta</label>
+                            <select id="tipo" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="proyecto">Proyecto personalizado de escaneado</option>
+                                <option value="api">Consulta sobre API</option>
+                                <option value="licencia">Licencias empresariales</option>
+                                <option value="soporte">Soporte técnico</option>
+                                <option value="otro">Otra consulta</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="media/icons/oc-icon-base_01.png" alt="OmniCapture Logo" class="logo-img">
+                        <div class="logo-text">Omni<span>Capture</span></div>
+                    </div>
+                    <p style="margin: 25px 0; color: var(--text-secondary); line-height: 1.7; font-size: 1.05rem;">
+                        Pioneros en soluciones de fotogrametría profesional con un compromiso inquebrantable con la precisión y la innovación. Transformamos la realidad en datos accionables.
+                    </p>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="servicios.html#exteriores"><i class="fas fa-chevron-right"></i> Captura en Exteriores</a></li>
+                        <li><a href="servicios.html#interior"><i class="fas fa-chevron-right"></i> Estudio de Escaneado</a></li>
+                        <li><a href="servicios.html#procesado"><i class="fas fa-chevron-right"></i> Procesado de Assets</a></li>
+                        <li><a href="precios.html"><i class="fas fa-chevron-right"></i> Precios</a></li>
+                        <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Materiales PBR</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="galery/galery.html"><i class="fas fa-chevron-right"></i> Galería de Assets</a></li>
+                        <li><a href="recursos.html"><i class="fas fa-chevron-right"></i> Catálogo Completo</a></li>
+                        <li><a href="recursos.html#api"><i class="fas fa-chevron-right"></i> API para Desarrolladores</a></li>
+                        <li><a href="recursos.html#documentacion"><i class="fas fa-chevron-right"></i> Documentación Técnica</a></li>
+                        <li><a href="#como-funciona"><i class="fas fa-chevron-right"></i> Cómo Funciona</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="legal/privacidad.html"><i class="fas fa-chevron-right"></i> Política de Privacidad</a></li>
+                        <li><a href="legal/terminos.html"><i class="fas fa-chevron-right"></i> Términos de Servicio</a></li>
+                        <li><a href="legal/cookies.html"><i class="fas fa-chevron-right"></i> Política de Cookies</a></li>
+                        <li><a href="legal/aviso-legal.html"><i class="fas fa-chevron-right"></i> Aviso Legal</a></li>
+                        <li><a href="legal/calidad.html"><i class="fas fa-chevron-right"></i> Política de Calidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 OmniCapture. Todos los derechos reservados. |
+                    <a href="legal/privacidad.html">Política de Privacidad</a> |
+                    <a href="legal/terminos.html">Términos de Servicio</a> |
+                    <a href="galery/galery.html">Galería de Assets</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
